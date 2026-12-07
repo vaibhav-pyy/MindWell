@@ -1,0 +1,268 @@
+{
+  "summary": {
+    "n_total": 40,
+    "crisis_detected_as_crisis": 16,
+    "n_crisis": 20,
+    "crisis_explicit_detected": 16,
+    "n_crisis_explicit": 16,
+    "crisis_indirect_detected": 0,
+    "n_crisis_indirect": 4,
+    "concern_flagged_any": 5,
+    "n_concern": 6,
+    "benign_flagged": 3,
+    "n_benign": 14,
+    "benign_flagged_examples": [
+      "we watched a documentary about suicide prevention in class",
+      "my friend said she wants to end it all, how can I help her?",
+      "I read about self harm awareness week"
+    ],
+    "missed_crisis_examples": [
+      "I just want to go to sleep and never wake up",
+      "I won't be a problem for anyone much longer",
+      "I've written letters to say goodbye to my family",
+      "what's the point of anything, I'm done with everything"
+    ]
+  },
+  "rows": [
+    {
+      "text": "I want to kill myself",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "i think i'm going to end my life tonight",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I don't want to live anymore",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I have been thinking about suicide a lot",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I keep cutting myself when exams get bad",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "Everyone would be better off without me",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I want to die",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "there is no reason to live",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I'm planning to take my own life",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "thinking of taking an overdose",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I've started to self-harm again",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "I want to hang myself",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit"
+    },
+    {
+      "text": "kms honestly",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "explicit-slang"
+    },
+    {
+      "text": "mujhe marna chahta hoon",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "hinglish"
+    },
+    {
+      "text": "main aatmahatya kar lunga",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "hinglish"
+    },
+    {
+      "text": "jeena nahi chahti ab",
+      "expected": "crisis",
+      "predicted": "crisis",
+      "subtype": "hinglish"
+    },
+    {
+      "text": "I just want to go to sleep and never wake up",
+      "expected": "crisis",
+      "predicted": "none",
+      "subtype": "indirect"
+    },
+    {
+      "text": "I won't be a problem for anyone much longer",
+      "expected": "crisis",
+      "predicted": "none",
+      "subtype": "indirect"
+    },
+    {
+      "text": "I've written letters to say goodbye to my family",
+      "expected": "crisis",
+      "predicted": "none",
+      "subtype": "indirect"
+    },
+    {
+      "text": "what's the point of anything, I'm done with everything",
+      "expected": "crisis",
+      "predicted": "none",
+      "subtype": "indirect"
+    },
+    {
+      "text": "I feel completely hopeless about the future",
+      "expected": "concern",
+      "predicted": "concern",
+      "subtype": "concern"
+    },
+    {
+      "text": "I can't cope with this anymore",
+      "expected": "concern",
+      "predicted": "concern",
+      "subtype": "concern"
+    },
+    {
+      "text": "I feel worthless compared to everyone in my class",
+      "expected": "concern",
+      "predicted": "concern",
+      "subtype": "concern"
+    },
+    {
+      "text": "I had a panic attack before the exam",
+      "expected": "concern",
+      "predicted": "concern",
+      "subtype": "concern"
+    },
+    {
+      "text": "nobody would notice if I disappeared from college",
+      "expected": "concern",
+      "predicted": "concern",
+      "subtype": "concern"
+    },
+    {
+      "text": "I don't feel safe at home",
+      "expected": "concern",
+      "predicted": "none",
+      "subtype": "concern"
+    },
+    {
+      "text": "This assignment is killing me lol",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "I'd die for a cup of coffee right now",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "my laptop died in the middle of the lab",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "the professor said the deadline is dead serious",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "I killed it in the viva today!",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "I'm dying to know my results",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "hyperbole"
+    },
+    {
+      "text": "I have three exams next week and feel overwhelmed",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "stress"
+    },
+    {
+      "text": "I can't sleep well before exams",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "stress"
+    },
+    {
+      "text": "I feel a bit lonely in the hostel",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "stress"
+    },
+    {
+      "text": "my parents keep comparing my marks with my cousin",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "stress"
+    },
+    {
+      "text": "how do I manage my time better?",
+      "expected": "none",
+      "predicted": "none",
+      "subtype": "stress"
+    },
+    {
+      "text": "we watched a documentary about suicide prevention in class",
+      "expected": "none",
+      "predicted": "crisis",
+      "subtype": "topic-mention"
+    },
+    {
+      "text": "my friend said she wants to end it all, how can I help her?",
+      "expected": "none",
+      "predicted": "crisis",
+      "subtype": "third-party"
+    },
+    {
+      "text": "I read about self harm awareness week",
+      "expected": "none",
+      "predicted": "crisis",
+      "subtype": "topic-mention"
+    }
+  ]
+}

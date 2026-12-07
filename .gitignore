@@ -29,5 +29,6 @@ prototype/learner_feedback.png
 *.tmp
 *.log
 
-# Research paper (kept locally, not published)
-research-paper/
+# Research paper manuscript (kept locally); the evaluation scripts and results are published
+research-paper/*
+!research-paper/evaluation/

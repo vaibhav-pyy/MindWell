@@ -1,0 +1,207 @@
+{
+  "date": "2026-10-24",
+  "data": "synthetic demo class (flask seed-demo)",
+  "by_k": {
+    "3": {
+      "sufficient_data": true,
+      "weeks_in_period": 12,
+      "weeks_visible": 7,
+      "weeks_suppressed": 5,
+      "contributors_per_visible_week": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "stressor_breakdowns_shown": 7
+    },
+    "5": {
+      "sufficient_data": true,
+      "weeks_in_period": 12,
+      "weeks_visible": 7,
+      "weeks_suppressed": 5,
+      "contributors_per_visible_week": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "stressor_breakdowns_shown": 7
+    },
+    "8": {
+      "sufficient_data": true,
+      "weeks_in_period": 12,
+      "weeks_visible": 7,
+      "weeks_suppressed": 5,
+      "contributors_per_visible_week": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "stressor_breakdowns_shown": 7
+    },
+    "10": {
+      "sufficient_data": false,
+      "weeks_in_period": 12,
+      "weeks_visible": 0,
+      "weeks_suppressed": 12,
+      "contributors_per_visible_week": [],
+      "stressor_breakdowns_shown": 0
+    }
+  },
+  "series_k5": [
+    {
+      "week": "2026-08-03",
+      "suppressed": true,
+      "metrics": null,
+      "participation_pct": 0
+    },
+    {
+      "week": "2026-08-10",
+      "suppressed": true,
+      "metrics": null,
+      "participation_pct": 0
+    },
+    {
+      "week": "2026-08-17",
+      "suppressed": true,
+      "metrics": null,
+      "participation_pct": 0
+    },
+    {
+      "week": "2026-08-24",
+      "suppressed": true,
+      "metrics": null,
+      "participation_pct": 0
+    },
+    {
+      "week": "2026-08-31",
+      "suppressed": true,
+      "metrics": null,
+      "participation_pct": 0
+    },
+    {
+      "week": "2026-09-07",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 67,
+        "stress_level": 47,
+        "anxiety_level": 41,
+        "academic_pressure_level": 17,
+        "sleep_score": 80,
+        "mood_level": 62
+      },
+      "participation_pct": 88
+    },
+    {
+      "week": "2026-09-14",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 62,
+        "stress_level": 51,
+        "anxiety_level": 32,
+        "academic_pressure_level": 30,
+        "sleep_score": 75,
+        "mood_level": 53
+      },
+      "participation_pct": 75
+    },
+    {
+      "week": "2026-09-21",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 63,
+        "stress_level": 45,
+        "anxiety_level": 39,
+        "academic_pressure_level": 49,
+        "sleep_score": 74,
+        "mood_level": 69
+      },
+      "participation_pct": 88
+    },
+    {
+      "week": "2026-09-28",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 60,
+        "stress_level": 52,
+        "anxiety_level": 33,
+        "academic_pressure_level": 52,
+        "sleep_score": 70,
+        "mood_level": 63
+      },
+      "participation_pct": 88
+    },
+    {
+      "week": "2026-10-05",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 63,
+        "stress_level": 42,
+        "anxiety_level": 36,
+        "academic_pressure_level": 62,
+        "sleep_score": 76,
+        "mood_level": 69
+      },
+      "participation_pct": 88
+    },
+    {
+      "week": "2026-10-12",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 54,
+        "stress_level": 69,
+        "anxiety_level": 38,
+        "academic_pressure_level": 72,
+        "sleep_score": 74,
+        "mood_level": 67
+      },
+      "participation_pct": 100
+    },
+    {
+      "week": "2026-10-19",
+      "suppressed": false,
+      "metrics": {
+        "wellness_index": 53,
+        "stress_level": 77,
+        "anxiety_level": 38,
+        "academic_pressure_level": 78,
+        "sleep_score": 76,
+        "mood_level": 68
+      },
+      "participation_pct": 62
+    }
+  ],
+  "rule_observations_k5": [
+    {
+      "text": "Average self-reported academic pressure rose from 72 to 78 (out of 100) between the weeks of 2026-10-12 and 2026-10-19.",
+      "metric": "academic_pressure_level",
+      "kind": "trend"
+    },
+    {
+      "text": "Average self-reported stress rose from 69 to 77 (out of 100) between the weeks of 2026-10-12 and 2026-10-19.",
+      "metric": "stress_level",
+      "kind": "trend"
+    },
+    {
+      "text": "In the week of 2026-10-19, 75% of contributing students selected 'Assignments & deadlines' as something weighing on them.",
+      "metric": "stressor:assignments",
+      "kind": "stressor"
+    },
+    {
+      "text": "Participation in wellness activities decreased from 100% to 62% of opted-in students week-on-week (current week still in progress).",
+      "metric": "participation",
+      "kind": "participation"
+    }
+  ]
+}

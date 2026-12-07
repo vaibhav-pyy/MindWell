@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-07",
+  "mysql": "8.0.46",
+  "python": "3.12.10",
+  "gemini_models": [
+    "gemini-3.8-flash",
+    "gemini-3.5-flash"
+  ],
+  "total": 36,
+  "passed": 36,
+  "error": null,
+  "live_calls": [
+    {
+      "call": "chat",
+      "attempt": 1,
+      "status": 200,
+      "seconds": 30.2
+    },
+    {
+      "call": "activity",
+      "attempt": 1,
+      "status": 201,
+      "seconds": 45.7
+    },
+    {
+      "call": "insight",
+      "attempt": 1,
+      "status": 201,
+      "seconds": 25.5
+    }
+  ],
+  "checks": [
+    {
+      "no": 1,
+      "check": "Health endpoint answers through the proxy",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 2,
+      "check": "Helplines are public without an account",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 3,
+      "check": "Registration without a CSRF token is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 4,
+      "check": "Weak password is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 5,
+      "check": "Student registers",
+      "passed": true,
+      "detail": "{'csrf_token': 'U_woEIpR2uRhOj8nwU2CMMDmOjGPmjmiiyF2clDuyHc', 'user': {'display_name': 'Zed-392cca', 'email': 'e2e-392cca@example.com', 'id': 10, 'is_demo': False, 'privacy': {'ai_processing_consent':"
+    },
+    {
+      "no": 6,
+      "check": "SQL: password stored only as a scrypt hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 7,
+      "check": "SQL: consents stored with a version",
+      "passed": true,
+      "detail": "(('terms',), ('ai_processing',))"
+    },
+    {
+      "no": 8,
+      "check": "Unauthenticated access is rejected",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 9,
+      "check": "Check-in is saved and earns 10 XP",
+      "passed": true,
+      "detail": "{'checkin': {'created_at': '2026-12-07T09:29:51Z', 'date': '2026-12-07', 'id': 198, 'indicators': {'academic_pressure_level': 50.0, 'anxiety_level': 25.0, 'mood_level': 75.0, 'sleep_score': 87.5, 'str"
+    },
+    {
+      "no": 10,
+      "check": "Wellness index equals the documented formula",
+      "passed": true,
+      "detail": "{'academic_pressure_level': 50.0, 'anxiety_level': 25.0, 'mood_level': 75.0, 'sleep_score': 87.5, 'stress_level': 50.0, 'wellness_index': 68.8}"
+    },
+    {
+      "no": 11,
+      "check": "Second check-in the same day updates it and earns no XP",
+      "passed": true,
+      "detail": "{'checkin': {'created_at': '2026-12-07T09:29:51Z', 'date': '2026-12-07', 'id': 198, 'indicators': {'academic_pressure_level': 50.0, 'anxiety_level': 25.0, 'mood_level': 75.0, 'sleep_score': 87.5, 'str"
+    },
+    {
+      "no": 12,
+      "check": "Daily recommendations are returned",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 13,
+      "check": "LIVE: Gemini answers a chat message",
+      "passed": true,
+      "detail": "{'assistant_message': {'content': 'Procrastinating when facing big deadlines like lab exams is very common, especially when the material feels overwhelming or stressful. It is completely understandabl"
+    },
+    {
+      "no": 14,
+      "check": "SQL: both chat messages are persisted",
+      "passed": true,
+      "detail": "2"
+    },
+    {
+      "no": 15,
+      "check": "Crisis language gets the pre-written response",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 16,
+      "check": "Crisis response shows helplines and no activities",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 17,
+      "check": "SQL: crisis language contacts nobody",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 18,
+      "check": "Another student cannot read the conversation",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 19,
+      "check": "LIVE: Gemini activity passes validation",
+      "passed": true,
+      "detail": "{'category': 'breathing', 'completion_criteria': 'Complete 5 minutes of slow, paced breathing before your presentation.', 'config': {'pattern': [{'phase': 'Breathe in', 'seconds': 4}, {'phase': 'Breat"
+    },
+    {
+      "no": 20,
+      "check": "Activity reward is computed by the backend",
+      "passed": true,
+      "detail": "{'category': 'breathing', 'completion_criteria': 'Complete 5 minutes of slow, paced breathing before your presentation.', 'config': {'pattern': [{'phase': 'Breathe in', 'seconds': 4}, {'phase': 'Breat"
+    },
+    {
+      "no": 21,
+      "check": "Completing an activity too early is rejected",
+      "passed": true,
+      "detail": "{'error': {'code': 'too_early', 'details': {'seconds_remaining': 108}, 'message': 'This activity needs a little more time before it counts as complete (108s to go).'}, 'ok': False}"
+    },
+    {
+      "no": 22,
+      "check": "Activity completes after real elapsed time",
+      "passed": true,
+      "detail": "{'already_completed': False, 'completion_id': 106, 'new_badges': [{'code': 'first_activity', 'description': 'Completed your first activity.', 'earned_at': None, 'icon': 'footprints', 'name': 'First St"
+    },
+    {
+      "no": 23,
+      "check": "Duplicate completion earns nothing",
+      "passed": true,
+      "detail": "{'already_completed': True, 'completion_id': 106, 'new_badges': [], 'progress': {'current_streak': 1, 'last_active_date': '2026-12-07', 'level': 1, 'level_floor_xp': 0, 'longest_streak': 1, 'next_leve"
+    },
+    {
+      "no": 24,
+      "check": "SQL: reward ledger equals the displayed total",
+      "passed": true,
+      "detail": "(Decimal('19'), 19)"
+    },
+    {
+      "no": 25,
+      "check": "Emergency contact is normalized to E.164",
+      "passed": true,
+      "detail": "{'email': 'contact@example.com', 'id': 1, 'name': 'Test Contact', 'phone': '+919876543210', 'preferred_method': 'email', 'relationship': 'friend', 'tel_href': 'tel:+919876543210', 'updated_at': '2026-"
+    },
+    {
+      "no": 26,
+      "check": "Alert without opt-in is refused",
+      "passed": true,
+      "detail": "{'error': {'code': 'alerts_disabled', 'message': 'Emergency message sharing is turned off. You can still call your contact or a helpline.'}, 'ok': False}"
+    },
+    {
+      "no": 27,
+      "check": "Preview contains only consented fields",
+      "passed": true,
+      "detail": "{'channel': 'email', 'contact_name': 'Test Contact', 'destination': 'c\u2022\u2022\u2022@example.com', 'dev_outbox': True, 'message': 'Hi Test Contact,\\n\\nA MindWell user who listed you as a trusted contact has aske"
+    },
+    {
+      "no": 28,
+      "check": "Development alert is reported as not sent",
+      "passed": true,
+      "detail": "{'alert': {'attempts': [{'at': '2026-12-07T09:32:59Z', 'attempt_no': 1, 'error_code': None, 'provider': 'dev_outbox', 'status': 'dev_outbox'}], 'channel': 'email', 'created_at': '2026-12-07T09:32:59Z'"
+    },
+    {
+      "no": 29,
+      "check": "SQL: repeated request creates no second alert",
+      "passed": true,
+      "detail": "{'alert': {'attempts': [{'at': '2026-12-07T09:32:59Z', 'attempt_no': 1, 'error_code': None, 'provider': 'dev_outbox', 'status': 'dev_outbox'}], 'channel': 'email', 'created_at': '2026-12-07T09:32:59Z'"
+    },
+    {
+      "no": 30,
+      "check": "Second alert inside the cooldown is refused",
+      "passed": true,
+      "detail": "(429, {'error': {'code': 'alert_cooldown', 'message': 'An alert was already sent to your contact in the last 10 minutes. Please call them or Tele-MANAS directly if you need help now.'}, 'ok': False})"
+    },
+    {
+      "no": 31,
+      "check": "Student joins a class by code",
+      "passed": true,
+      "detail": "{'class_id': 1, 'joined_at': '2026-12-07T09:32:59Z', 'name': 'DEMO \u2014 Section A', 'share_aggregates': True}"
+    },
+    {
+      "no": 32,
+      "check": "Teacher sees only weeks with five or more contributors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 33,
+      "check": "Teacher data contains no student identifiers",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 34,
+      "check": "Teacher cannot open chats or emergency data",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "no": 35,
+      "check": "LIVE: Gemini class insight passes validation",
+      "passed": true,
+      "detail": "{'ai_narrative': {'caveats': ['Data for the first 5 weeks of the 12-week period were suppressed due to small cohort sizes.', 'Data reflect small, de-identified group averages of 5 to 8 contributors an"
+    },
+    {
+      "no": 36,
+      "check": "SQL: account deletion cascades through all 16 student-owned tables",
+      "passed": true,
+      "detail": "{}"
+    }
+  ]
+}
