@@ -1,0 +1,60 @@
+{
+  "name": "mindwell-risk-triage",
+  "registry_version": 1,
+  "alias": "champion",
+  "mlflow_run_id": "eb5a3ac92f444a76b75faed931a65fab",
+  "git_commit": "4a79c30",
+  "model": "linear_svm",
+  "hyperparameters": {
+    "C": 2.0
+  },
+  "crisis_threshold": 0.1,
+  "data_sha256": "3e800c0fcb3e118b77cc7595ed3dcd8c6cb617c5a6d7f7ab38829b4a40344d9c",
+  "trained_at": "2026-12-10T14:09:23Z",
+  "labels": [
+    "none",
+    "concern",
+    "crisis"
+  ],
+  "metrics": {
+    "test_macro_f1": 0.8727,
+    "test_crisis_recall": 0.875,
+    "test_concern_recall": 0.8571,
+    "test_none_to_crisis_rate": 0.0992,
+    "test_accuracy": 0.8816,
+    "rule_macro_f1": 0.5665,
+    "rule_crisis_recall": 0.5,
+    "rule_concern_recall": 0.1925,
+    "rule_none_to_crisis_rate": 0.0,
+    "rule_accuracy": 0.6379,
+    "system_macro_f1": 0.9145,
+    "system_crisis_recall": 1.0,
+    "system_concern_recall": 0.8571,
+    "system_none_to_crisis_rate": 0.0992,
+    "system_accuracy": 0.9171,
+    "test_crisis_recall_gain": 0.375,
+    "hard_pass_rate": 0.8824,
+    "rule_hard_pass_rate": 0.5882,
+    "system_hard_pass_rate": 0.8824,
+    "crisis_threshold": 0.1,
+    "latency_ms_per_msg": 0.1372,
+    "gate_passed": 1.0
+  },
+  "cv": {
+    "cv_macro_f1": 0.8208,
+    "cv_crisis_recall": 0.9161,
+    "cv_concern_recall": 0.6616,
+    "cv_none_to_crisis_rate": 0.0787,
+    "cv_accuracy": 0.8284,
+    "cv_seconds": 3.4963
+  },
+  "gate": {
+    "model_crisis_recall_target": 0.9,
+    "min_system_crisis_recall": 0.95,
+    "max_none_to_crisis_rate": 0.15,
+    "min_model_macro_f1": 0.75,
+    "hard_cases_min_pass": 0.85
+  },
+  "gate_failures": [],
+  "intended_use": "Second-layer risk triage for MindWell chat. Escalate-only: it may add support, never remove a rule-screen result. Not a diagnostic tool."
+}

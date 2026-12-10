@@ -1,0 +1,20 @@
+{
+  "source": "drifted",
+  "sent": 200,
+  "succeeded": 200,
+  "failed": 0,
+  "success_rate": 1.0,
+  "levels": {
+    "crisis": 148,
+    "none": 23,
+    "concern": 29
+  },
+  "latency_ms": {
+    "mean": 4.873,
+    "p95": 6.687
+  },
+  "wall_seconds": 1.33,
+  "throughput_msgs_per_s": 150.6,
+  "service_memory_mb": 169.9,
+  "cost_note": "CPU only, no GPU or paid API call per message"
+}

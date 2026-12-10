@@ -1,0 +1,27 @@
+{
+  "requests": 601,
+  "degraded_rate": 0.0,
+  "latency_ms": {
+    "p50": 4.037,
+    "p95": 6.3,
+    "p99": 7.361
+  },
+  "level_share": {
+    "none": 0.2978,
+    "concern": 0.208,
+    "crisis": 0.4942
+  },
+  "training_share": {
+    "none": 0.4362,
+    "concern": 0.2833,
+    "crisis": 0.2806
+  },
+  "rule_vs_model_disagreement": 0.4542,
+  "length_psi": 2.9567,
+  "model_versions": {
+    "1": 601
+  },
+  "alerts": [
+    "input drift: message-length PSI 2.9567 > 0.2"
+  ]
+}

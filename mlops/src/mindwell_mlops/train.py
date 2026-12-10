@@ -149,12 +149,14 @@ def main():
         m["latency_ms_per_msg"] = (time.perf_counter() - t0) * 1000 / len(test)
         fails = gate_failures(m, gate)
         m["gate_passed"] = float(not fails)
-        mlflow.log_params({"model": best["model"], **best["hp"], "crisis_threshold": t, "data_sha256": manifest["sha256"]["dataset.csv"][:16]})
+        mlflow.log_params({"model": best["model"], **best["hp"], "crisis_threshold": t,
+                           "data_sha256": manifest["sha256"]["dataset.csv"][:16]})
         mlflow.log_metrics(m)
 
         fig, axes = plt.subplots(1, 3, figsize=(13, 4))
-        for ax, (title, pred) in zip(axes, [("Rule screen alone", rule_test), (f"Model alone ({best['model']})", test_pred),
-                                             ("Deployed: rule + model", sys_test)]):
+        panels = [("Rule screen alone", rule_test), (f"Model alone ({best['model']})", test_pred),
+                  ("Deployed: rule + model", sys_test)]
+        for ax, (title, pred) in zip(axes, panels, strict=True):
             ConfusionMatrixDisplay(confusion_matrix(test.label, pred, labels=LABELS), display_labels=LABELS).plot(
                 ax=ax, cmap="Blues", colorbar=False)
             ax.set_title(title)
@@ -184,8 +186,9 @@ def main():
 
         card = {
             "name": params["registry"]["model_name"], "registry_version": version, "alias": params["registry"]["alias"],
-            "mlflow_run_id": run.info.run_id, "git_commit": commit, "model": best["model"], "hyperparameters": best["hp"], "crisis_threshold": t,
-            "data_sha256": manifest["sha256"]["dataset.csv"], "trained_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "mlflow_run_id": run.info.run_id, "git_commit": commit, "model": best["model"],
+            "hyperparameters": best["hp"], "crisis_threshold": t, "data_sha256": manifest["sha256"]["dataset.csv"],
+            "trained_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
             "labels": LABELS, "metrics": {k: round(v, 4) for k, v in m.items()},
             "cv": {k: round(v, 4) for k, v in best.items() if k.startswith("cv_")},
             "gate": gate, "gate_failures": fails,

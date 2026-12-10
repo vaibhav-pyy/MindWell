@@ -45,4 +45,4 @@ def combine(rule_level, model_level):
 
 
 def system_levels(raw_texts, model_levels):
-    return np.array([combine(safety.screen(t), m) for t, m in zip(raw_texts, model_levels)], dtype=object)
+    return np.array([combine(safety.screen(t), m) for t, m in zip(raw_texts, model_levels, strict=False)], dtype=object)

@@ -1,0 +1,20 @@
+{
+  "source": "test",
+  "sent": 400,
+  "succeeded": 400,
+  "failed": 0,
+  "success_rate": 1.0,
+  "levels": {
+    "concern": 96,
+    "crisis": 148,
+    "none": 156
+  },
+  "latency_ms": {
+    "mean": 3.948,
+    "p95": 5.393
+  },
+  "wall_seconds": 2.35,
+  "throughput_msgs_per_s": 170.4,
+  "service_memory_mb": 170.4,
+  "cost_note": "CPU only, no GPU or paid API call per message"
+}
