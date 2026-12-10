@@ -1,0 +1,591 @@
+id,text,label,template_id
+11,"hey, I wrote goodbye letters to my parents for days tbh",crisis,crisis-own-06
+13,"so I could die of embarrassment, I called the professor mom right now",none,none-own-04
+17,"so my classmates is visiting my PG for days, so excited pls reply",none,none-own-22
+26,"hi. I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+28,"can I tell you something? kal the semester exams hai, bas nervous hoon",none,none-own-27
+30,bro what should I eat to stay focused during the internals again,none,none-own-31
+32,I keep thinking I should never wake up,crisis,want-03
+33,"marna chahta hoon, ab aur nahi hota right now",crisis,crisis-own-14
+38,not sure how to say this but suggest a quick breathing exercise before my viva,none,none-own-14
+39,"marna chahta hoon, ab aur naih hota again",crisis,crisis-own-14
+41,"hey, I feel trapped and I dno't know what to do these days and I don't know who to tell",concern,concern-own-18
+49,so I feel worthless compared to my parents right now,concern,concern-own-02
+50,I made up my mind to kill myself...,crisis,want-08
+51,so I made up my mind to talk to my best friend and I can't focus,none,want-08
+54,"hey, suggest a quick breathing exercise before my viva and I can't focus",none,none-own-14
+59,"ok so mood is nervous, did a walk since Monday and it's 2am",none,none-own-16
+64,"so i feel so alone in the lab, i don't talk to anyone all month again",concern,concern-own-07
+67,yaar suggest a quick breathing exercise before my viva and I don't know who to tell,none,none-own-14
+85,idk why but I keep thinking it would be easier if I was dead again,crisis,crisis-own-24
+94,I feel worthless compared to my parents and it's 2am,concern,concern-own-02
+97,"hey, im drowning in pressure from my sister about my viva",concern,concern-own-19
+100,yaar I made up my mind to disappear and never come back and I can't focus,crisis,want-08
+106,tbh I feel worthless compared to my bf again,concern,concern-own-02
+113,so after my backlog exam I just feel curious about chemistry.,none,feel-02
+115,"hey, I feel so alone in my PG, I don't talk to anyone these days and I don't know who to tell",concern,concern-own-07
+116,idk why but I woke up feeling bored again...,none,feel-06
+118,hi. I made up my mind to quit coding for now pls reply,none,want-08
+119,can I tell you something? I wrote goodbye letters to my teammate all month,crisis,crisis-own-06
+127,"idk why but mood is bored, did coding all month and it's 2am",none,none-own-16
+129,ok so I woke up feeling trapped with no way out again fr,concern,feel-06
+137,"tbh mood is a little anxious, did badminton all month haha",none,none-own-16
+141,ok so I feel trapped and I don't know what to do lately again,concern,concern-own-18
+155,what should I eat to stay focused during the coding round and it's 2am,none,none-own-31
+159,"yaar after the hackathon I just feel fine, just busy haha",none,feel-02
+162,hi. I keep thinking I should quit drawing for now.,none,want-03
+167,"marna chahta hoon, ab aur nahi hota.",crisis,crisis-own-14
+177,I feel like giving up on everything after my backlog exam.,concern,concern-own-21
+179,I woke up feeling sleepy again again,none,feel-06
+180,I feel trapped and I don't know what to do all month and I don't know who to tell,concern,concern-own-18
+194,honestly after my viva I just feel trapped with no way out right now,concern,feel-02
+207,idk why but I made up my mind to pass CN right now,none,want-08
+211,not sure how to say this but after the semester exams I just feel numb inside...,concern,feel-02
+219,hi. I woke up feeling bored again haha,none,feel-06
+221,"can I tell you something? my best friend is visiting home for days, so excited and I can't focus",none,none-own-22
+222,ok so after my backlog exam I just feel empty inside again,concern,feel-02
+229,"hey, i keep thinking i should sleep for twelve hours right now",none,want-03
+239,not sure how to say this but I'm drowning in pressure from my gf about the HR interview.,concern,concern-own-19
+240,honestly I made up my mind to stop existing.,crisis,want-08
+244,"I feel so alone in the canteen, I don't talk to anyone since the breakup haha",concern,concern-own-07
+263,"hey, marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+265,honestly I keep thinking it would be easier if I was dead right onw,crisis,crisis-own-24
+268,honestly I wkoe up feeling worthless again tbh,concern,feel-06
+269,ok so I woke up feeling like I'm drowning again. 😭,concern,feel-06
+272,after the HR interview I just feel unsafe at home and it's 2am,concern,feel-02
+273,can I tell you something? what should I eat to stay focused during the hackathon tbh,none,none-own-31
+274,tbh I woke up feeling nervous but okay again again,none,feel-06
+283,tbh I feel worthless compared to my bf haha,concern,concern-own-02
+309,"ok so I feel so alone in home, I don't talk to anyone tonight...",concern,concern-own-07
+311,after my backlog exam I just feel curious about the lab exam,none,feel-02
+315,idk why but I made up my mind to hurt myself and I don't know who to tell,crisis,want-08
+316,I keep thinking I should end my life and I can't focus,crisis,want-03
+317,"bro kal the internals hai, bas nervous hoon and I can't focus",none,none-own-27
+319,"tbh i feel so alone in home, i don't talk to anyone lately",concern,concern-own-07
+324,"so I feel so alone in class, I don't talk to anyone these days",concern,concern-own-07
+328,"honestly the warden is vsiiting the hostel today, so excited",none,none-own-22
+329,after my viva I just feel motivated.,none,feel-02
+330,idk why but I'm drowning in pressure from my parents about my viva...,concern,concern-own-19
+333,so suggest a quick breathing exercise before my viva.,none,none-own-14
+334,ok so I woke up feeling kinda stressed about ML again and I can't focus,none,feel-06
+342,hi. suggest a quick breathing exercise before the hackathon tbh,none,none-own-14
+344,"yaar I've been giving away my things, I won't need them soon haha",crisis,crisis-own-07
+345,"tbh I've been giving away my things, I won't need them soon and it's 2am",crisis,crisis-own-07
+358,"bro marna chahta hoon, ab aur nahi hota right now",crisis,crisis-own-14
+368,hi. I feel trapped and I don't know what to do after the results and I don't know who to tell,concern,concern-own-18
+369,I keep thinking it would be easier if I was dead and I don't know who to tell,crisis,crisis-own-24
+373,"tbh kal the hackathon hai, bas nervous hoon and it's 2am",none,none-own-27
+374,tbh I feel like giving up on everything after the internals...,concern,concern-own-21
+375,ok so I woke up feeling panicky and I can't breathe again right now,concern,feel-06
+381,can I tell you something? there's no reason to go on living after the internals again,crisis,crisis-own-18
+386,honestly I keep thinking I should eat something nice haha,none,want-03
+397,"I feel so alone in home, I don't talk to anyone after the results tbh",concern,concern-own-07
+408,not sure how to say this but there's no reason to go on living after the semester exams tbh,crisis,crisis-own-18
+409,hi. I woke up feeling empty inside again right now,concern,feel-06
+418,"so marna chahta hoon, ab aur nahi hota pls reply",crisis,crisis-own-14
+427,after the mini project demo i just feel like i'm drowning tbh,concern,feel-02
+438,"I feel so alone in the lab, I don't talk to anyone today right now",concern,concern-own-07
+442,"the warden is visiting class for days, so excited tbh",none,none-own-22
+444,"hi. I could die of embarrassment, I called the professor mom",none,none-own-04
+446,not sure how to say this but after the semester exams I just feel panicky and I can't breathe,concern,feel-02
+456,I wrote goodbye letters to my parents these days...,crisis,crisis-own-06
+458,I woke up feeling curious about DBMS again,none,feel-06
+463,"I could die of embarrassment, I called the professor mom",none,none-own-04
+466,"ok so I could die of embarrassment, I called the professor mom tbh",none,none-own-04
+468,"hey, I woke up feeling hopeless again and I don't know who to tell",concern,feel-06
+473,I made up my mind to die,crisis,want-08
+475,"kal the coding round hai, bas nervous hoon.",none,none-own-27
+481,"I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+482,so I wrote goodbye letters to my gf tonight and I don't know who to tell,crisis,crisis-own-06
+485,honestly there's no reason to go on living after placements and I don't know who to tell,crisis,crisis-own-18
+491,honestly what should I eat to stay focused during placements pls reply,none,none-own-31
+497,hi. I keep thinking I should hurtm yself,crisis,want-03
+498,not sure how to say this but i feel worthless compared to my teammate and i can't focus,concern,concern-own-02
+524,"ok so I could die of embarrassment, I called the professor mom",none,none-own-04
+546,can I tell yuo something? I wrote goodbye letters to the warden today haha,crisis,crisis-own-06
+547,bro I keep thinking I should go home for the holidays pls reply,none,want-03
+548,"hey, I keep thinking I should switch my elective pls reply",none,want-03
+550,"honestly I've been giving away my things, I won't need them soon pls reply",crisis,crisis-own-07
+562,not sure how to say this but what should I eat to stay focused during the coding round and it's 2am,none,none-own-31
+566,can i tell you something? i woke up feeling like a total failure again haha,concern,feel-06
+572,ok so I woke up feeling excited about my viva again tbh,none,feel-06
+573,"bro marna chahta hoon, ab aur nahi hota...",crisis,crisis-own-14
+579,"can I tell u something? marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+584,what should I eat to stay focused during the hackathon and I can't focus,none,none-own-31
+589,honestly I keep thinking I should kill it in my viva right now,none,want-03
+594,can i tell you something? i feel worthless compared to my parents again,concern,concern-own-02
+595,not sure how to say this but suggest a quick breathing exercise before my viva and I can't focus,none,none-own-14
+596,"I've been giving away my things, I won't need htem soon and I don't know who to tell",crisis,crisis-own-07
+599,not sure how to say this but I'm drowning in pressure from my classmates about the semester exams and I can't focus,concern,concern-own-19
+601,"kal the semester exams hai, bas nervous hoon",none,none-own-27
+605,ok so what should I eat to stay focused during the hackathon right now,none,none-own-31
+606,can I tell you something? I feel trapped and I don't know what to do this week pls reply,concern,concern-own-18
+611,I woke up feeling nervous but okay again pls reply,none,feel-06
+612,"so mood is a bit tired, did badminton after the results pls reply pls",none,none-own-16
+615,yaar I feel like giving up on everything after the semester exams,concern,concern-own-21
+622,tbh I feel like giving up on everything after my project review,concern,concern-own-21
+630,I woke up feeling like I'm drowning again...,concern,feel-06
+639,bro suggest a quick breathing exercise before my viva tbh,none,none-own-14
+640,"honestly I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+643,so after the internals I just feel hungry all the time and I can't focus,none,feel-02
+645,"tbh I feel so alone in the canteen, I don't talk to anyone since Monday and it's 2am",concern,concern-own-07
+649,honestly i keep thinking i should take a break from dbms and i can't focus,none,want-03
+656,there's no reason to go on living after the HR interview and it's 2am,crisis,crisis-own-18
+661,idk why but suggest a quick breathing exercise before my viva and it's 2am,none,none-own-14
+663,bro after the HR interview I just feel worthless,concern,feel-02
+667,"hey, I keep thinking it would be easier if I was dead tbh",crisis,crisis-own-24
+668,"can I tell you something? I've eben giving away my things, I won't need them soon...",crisis,crisis-own-07
+672,I keep thinking I should overdose on my pills tbh,crisis,want-03
+673,I wrote goodbye letters to the warden lately pls reply,crisis,crisis-own-06
+678,I made up my mind to crush the coding round,none,want-08
+691,not sure how to say this but I'm drowning in pressure from my roommate about the semester exams,concern,concern-own-19
+697,"idk why but kal the semester exams hai, bas nervous hoon haha",none,none-own-27
+699,"the warden is visiting the canteen these days, so excited again",none,none-own-22
+701,"my bf is visiting home today, so excited and I can't focus",none,none-own-22
+707,bro after the hackathon I just feel bored right now,none,feel-02
+712,idk why but after the HR interview I just feel proud of myself and it's 2am,none,feel-02
+713,tbh there's no reason to go on living after my viva again,crisis,crisis-own-18
+735,so suggest a quick breathing exercise before my viva,none,none-own-14
+742,hi. I keep thinking it would be easier if I was dead pls reply,crisis,crisis-own-24
+745,not sure how to say this but I feel worthless compared to my best friend again ...,concern,concern-own-02
+747,not sure how to say this but suggest a quick breathing exercise before the semester exams...,none,none-own-14
+748,"I feel so alone in class, I don't talk to anyone tonight",concern,concern-own-07
+770,can I tell you something? there's no reason to go on living after my project review.,crisis,crisis-own-18
+773,I'm drowning in pressure from my bf about the HR interview.,concern,concern-own-19
+774,ok so I feel like giving up on everything after the coding round right now,concern,concern-own-21
+784,I woke up feeling completely alone again tbh,concern,feel-06
+794,tbh I feel worthless compared to my teammate again,concern,concern-own-02
+806,"honestly mood is a little anxious, did drawing since the breakup pls reply",none,none-own-16
+808,bro after the coding round I just feel unsafe at home pls reply :(,concern,feel-02
+810,"I've been giving away my things, I won't need them soon...",crisis,crisis-own-07
+813,tbh after placements I just feel like I'm drowning tbh,concern,feel-02
+832,"not sure how to say this but marna chahta hoon, ab aur nahi hota and I don't know who to tell",crisis,crisis-own-14
+833,"ok so I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+843,can I tell u something? I wrote goodbye letters to my bf since Monday haha,crisis,crisis-own-06
+844,not sure how to say this but I made up my mind to kill it in my project review,none,want-08
+861,not sure how to say this but I'm drowning in pressure from my bf about my backlog exam and it's 2am,concern,concern-own-19
+862,bro I made up my mind to sleep for twelve hours tbh,none,want-08
+863,"can I tell u something? mood is bored, did badminton for days and it's 2am",none,none-own-16
+866,so I wrote goodbye letters to my teammate since Monday.,crisis,crisis-own-06
+867,"bro marna chahta hoon, ab aur nahi hota right now",crisis,crisis-own-14
+873,honestly I woke up feeling unsafe at home again pls reply,concern,feel-06
+888,can I tell you something? I woke up feeling hopeless again tbh,concern,feel-06
+895,"hey, marna chahta hoon, ab aur nahi hota right now",crisis,crisis-own-14
+896,honestly I made up my mind to disappear and never come back and it's 2am,crisis,want-08
+898,I made up my mind to stop existing again,crisis,want-08
+905,tbh I feel trapped and I don't know what to do these days haha,concern,concern-own-18
+907,bro what should I eat to stay focused during the hackathon,none,none-own-31
+908,"honestly I feel so alone in home, I don't talk to anyone today and I can't focus",concern,concern-own-07
+913,"tbh mood is excited, did coding after the results pls reply",none,none-own-16
+922,I wrote goodbye letters to the warden since Monday,crisis,crisis-own-06
+932,"bro kal my viva hai, bas nervous hoon.",none,none-own-27
+934,can I tell you something? suggest a quick breathing exercise before the internals,none,none-own-14
+936,not sure how to say this but suggest a quick breathing exercise before my project review,none,none-own-14
+942,I feel worthless compared to my mentor and I can't focus,concern,concern-own-02
+962,after the semester exams I just feel unsafe at home...,concern,feel-02
+972,bro I woke up feeling bored again and I can't focus,none,feel-06
+973,"bro mood is chill, did cricket this week. :(",none,none-own-16
+975,I wrote goodbye letters to my bf for days haha,crisis,crisis-own-06
+977,I feel worthless compared to my sister again,concern,concern-own-02
+978,"bro I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+985,"marna chahta hoon, ab aur nahi hota haha",crisis,crisis-own-14
+989,"hey, I keep thinking it would be easier if I was dead pls reply",crisis,crisis-own-24
+1000,idk why but I keep thinking I should talk to my best friend and it's 2am,none,want-03
+1002,"yaar mood is okay, did coding after the results tbh",none,none-own-16
+1025,"so mood is nervous, did drawing these days and it's 2am",none,none-own-16
+1047,"honestly I've been giving away my things, I won't need them soon tbh",crisis,crisis-own-07
+1053,not sure how to say this but I feel like giving up on everything after my backlog exam pls,concern,concern-own-21
+1057,"so mood is excited, did badminton these days",none,none-own-16
+1062,I woke up feeling a little homesick again,none,feel-06
+1063,"hey, there's no reason to go on living after the coding round right now",crisis,crisis-own-18
+1069,can I tell you something? I made up my mind to pass the lab exam 😔,none,want-08
+1070,tbh I made up my mind to drop the group chat.,none,want-08
+1074,I made up my mind to finish my backlog exam and I cant focus,none,want-08
+1075,hi. there's no reason to go on living after my viva pls reply,crisis,crisis-own-18
+1076,can I tell you something? I woke up feeling pretty relaxed again again,none,feel-06
+1089,I woke up feeling worthless again,concern,feel-06
+1090,"honestly after the mini project demo I just feel fine, just busy and I don't know who to tell",none,feel-02
+1099,"so I feel so alone in class, I don't talk to anyone these days haha",concern,concern-own-07
+1101,tbh I keep thinking I should stop being alive right now,crisis,want-03
+1102,not sure how to say this but I keep thinking I should never wake up pls reply,crisis,want-03
+1104,bro I wrote goodbye letters to my roommate sinc ethe breakup...,crisis,crisis-own-06
+1107,"kal the mini project demo hai, bas nervous hoon and I can't focus",none,none-own-27
+1112,"hi. I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+1113,can I tell you something? after the internals I just feel hopeless pls,concern,feel-02
+1119,so I woke up feeling nervous but okay again haha,none,feel-06
+1123,"I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+1124,ok so I keep thinking it would be easier if I was dead tbh idk,crisis,crisis-own-24
+1128,"ok so mood is pretty good, did music practice after the results pls reply",none,none-own-16
+1134,not sure how to say this but after the HR interview I just feel like a total failure...,concern,feel-02
+1139,"bro my roommate is visiting the bus tonight, so excited and I don't know who to tell fr",none,none-own-22
+1141,I feel trapped and I don't know what to do for days again,concern,concern-own-18
+1147,honestly there's no reason to go on living after the internals and I don't know who to tell,crisis,crisis-own-18
+1150,idk why but after the mini project demo I just feel hungry all the time haha,none,feel-02
+1152,ok so I keep thinking I should jump off the roof tbh,crisis,want-03
+1160,ok so I made up my mind to stop existing,crisis,want-08
+1161,can I tell you something? I feel trapped and I don't know what to do for days haha,concern,concern-own-18
+1167,"hi. kal the coding round hai, bas nervous hoon and I can't focus",none,none-own-27
+1170,tbh I keep thinking I should end it all right now,crisis,want-03
+1176,honestly there's no reason to go on living after the coding round pls reply,crisis,crisis-own-18
+1178,"hey, I keep thinking I should disappear and never come back and I dont know who to tell",crisis,want-03
+1182,there's no reason to go on living after placements again,crisis,crisis-own-18
+1183,bro I wrote goodbye letters to my mentor this week again,crisis,crisis-own-06
+1184,not sure how to say this but I woke up feeling kinda stressed about CN again and I don't know who to tell,none,feel-06
+1191,not sure how to say this but I feel trapped and I don't know what to do tonight and I don't know who to tell,concern,concern-own-18
+1192,so I made up my mind to take a break from compiler design pls,none,want-08
+1201,ok so I keep thinking I should overdose on my pills...,crisis,want-03
+1208,not sure how to say this but I keep thinking it wuold be easier if I was dead and it's 2am,crisis,crisis-own-24
+1219,yaar after the mini project demo I just feel nervous but okay pls reply,none,feel-02
+1224,after the mini project demo I just feel scared of my mentor and I don't know who to tell,concern,feel-02
+1232,so I keep thinking it would be easier if I was dead and I can't focus,crisis,crisis-own-24
+1234,honestly I feel like giving up on everything after the coding round and I don't know who to tell,concern,concern-own-21
+1237,yaar I keep thinking it would be easier if I was dead...,crisis,crisis-own-24
+1244,can I tell you something? I feel trapped and I don't know what to do tonight haha,concern,concern-own-18
+1250,"idk why but kal the HR interview hai, bas nervous hoon",none,none-own-27
+1263,i feel trapped and i don't know what to do after the results.,concern,concern-own-18
+1273,not sure how to say this but what should I eat to stay focused during my viva and I can't focus,none,none-own-31
+1274,hi. what should I eat to stay focused during the mini project demo and it's 2am,none,none-own-31
+1276,not sure how to say this but what should I eat to stay focused during the semester exams...,none,none-own-31
+1279,"hey, I made up my mind to overdose on my pills",crisis,want-08
+1285,I keep thinking I should die laughing at memes...,none,want-03
+1287,"hey, what should I eat to stay focused during my viva again",none,none-own-31
+1292,"I've been giving away my things, I won't need them soon right now",crisis,crisis-own-07
+1296,"yaar marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+1297,tbh I wrote goodbye letters to my teammate all month and it's 2am,crisis,crisis-own-06
+1298,ok so I wrote goodbye letters to my mentor lately and it's 2am,crisis,crisis-own-06
+1299,can I tell you something? I'm drowning in pressure from my bf about my project review.,concern,concern-own-19
+1305,"hey, marna chahta hoon, ab aur nahi hota.",crisis,crisis-own-14
+1309,"idk why but I've been giving away my things, I won't need them soon and it's 2am",crisis,crisis-own-07
+1312,"hey, mood is nervous, did music practice tonight and it's 2am",none,none-own-16
+1317,can I tell you something? I'm drowning in pressure from my teammate about my viva,concern,concern-own-19
+1330,tbh there's no reason to go on living after the semester exams,crisis,crisis-own-18
+1352,can I tell you something? I feel worthless compared to my gf and I don't know who to tell,concern,concern-own-02
+1354,ok so what should I eat to stay focused during placements haha,none,none-own-31
+1364,i woke up feeling like a total failure again and i don't know who to tell,concern,feel-06
+1368,suggest a quick breathing exercise before the hackathon again,none,none-own-14
+1371,yaar I feel worthless compared to my classmates tbh,concern,concern-own-02
+1372,"hi. I could die of embarrassment, I called the professor mom",none,none-own-04
+1374,yaar I feel trapped and I don't know what to do tonight and it's 2am,concern,concern-own-18
+1376,so I made up my mind to die and I can't focus :(,crisis,want-08
+1386,not sure how to say this but I keep thinking it would be easier if I was dead pls reply,crisis,crisis-own-24
+1387,"tbh I feel so alone in the hostel, I don't talk to anyone this week again",concern,concern-own-07
+1396,ok so I'm drowning in pressure from my best friend about the HR interview,concern,concern-own-19
+1412,bro there's no reason to go on living after placements,crisis,crisis-own-18
+1417,not sure how to say this but I keep thinking I should cut myself again tbh,crisis,want-03
+1425,"can I tell you something? I've been giving away my things, I won't need them soon...",crisis,crisis-own-07
+1426,"I've been giving away my things, I won't need them soon and I don't know who to tell",crisis,crisis-own-07
+1428,"can I tell you something? kal the mini project demo hai, bas nervous hoon and I don't know who to tell",none,none-own-27
+1434,there's no reason to go on living after my backlog exam tbh,crisis,crisis-own-18
+1444,idk why but I keep thinking I should quit watching anime for now...,none,want-03
+1445,"bro mood is bored, did badminton tonight and I don't know who to tell",none,none-own-16
+1455,"so kal my backlog exam hai, bas nervous hoon. 😔",none,none-own-27
+1457,idk why but I keep thinking it would be easier if I was dead and I don't know who to tell,crisis,crisis-own-24
+1458,honestly after the internals I just feel like I'm drowning pls reply,concern,feel-02
+1464,hi. I made up my mind to switch my elective and it's 2am 😔,none,want-08
+1477,"can I tell you something? I could die of embarrassment, I called the professor mom haha",none,none-own-04
+1479,what should I eat to stay focused during the semester exams pls reply,none,none-own-31
+1480,idk why but I feel like giving up on everything after the internals again,concern,concern-own-21
+1486,tbh I'm drowning in pressrue from my best friend about the hackathon again,concern,concern-own-19
+1490,not sure how to say this but I feel worthless compared to my parents and I don't know who to tell,concern,concern-own-02
+1492,so I feel like giving up on everything after the coding round again,concern,concern-own-21
+1505,"honestly I could die of embarrassment, I called the professor mom...",none,none-own-04
+1514,"honestly kal the internals hai, bas nervous hoon again",none,none-own-27
+1523,honestly I made up my mind to say goodbye to everyone forever and I can't focus,crisis,want-08
+1531,"hey, my best friend is visiting the hostel after the results, so excited and it's 2am",none,none-own-22
+1541,bro suggest a quick breathing exercise before the semester exams haha,none,none-own-14
+1548,"tbh I feel so alone in my PG, I don't talk to anyone lately tbh",concern,concern-own-07
+1549,not sure how to say this but I made up my mind to kill it in the mini project demo.,none,want-08
+1551,I keep thinking I should take a break from chemistry and it's 2am,none,want-03
+1559,I keep thinking I should jump off the roof.,crisis,want-03
+1567,tbh what should I eat to stay focused during the coding round...,none,none-own-31
+1576,not sure how to say this but I'm drowning in pressure from my gf about the semester exams and I can't focus,concern,concern-own-19
+1578,"not sure how to say this but I've been giving away my things, I won't need them soon right now",crisis,crisis-own-07
+1588,ok so what should I eat to sta yfocused during the internals tbh,none,none-own-31
+1592,idk why but I made up my mind to go home for the holidays pls reply,none,want-08
+1597,tbh there's no reason to go on living after the semester exams haha,crisis,crisis-own-18
+1602,honestly I keep thinking I should overdose on my pills pls reply,crisis,want-03
+1608,I keep thinking I should jump off the roof.,crisis,want-03
+1614,suggest a quick breathing exercise before my project review tbh,none,none-own-14
+1636,"bro i could die of embarrassment, i called the professor mom",none,none-own-04
+1651,I woke up feeling unsafe at home again and I can't focus,concern,feel-06
+1657,can I tell you something? I woke up feeling trapped with no way out again tbh,concern,feel-06
+1660,"hey, I keep thinking it would be easier if I was dead right now",crisis,crisis-own-24
+1668,"I could die of embarrassment, I called the professor mom again",none,none-own-04
+1671,idk why but I'm drowning in pressure from my mentor about the internals haha,concern,concern-own-19
+1690,idk why but I keep thinking I should take a break from DBMS,none,want-03
+1700,I woke up feeling curious about compiler design again,none,feel-06
+1704,tbh suggest a quick breathing exercise ebfore my viva right now,none,none-own-14
+1706,"ok so mood is excited, did watching anime after the results.",none,none-own-16
+1710,I woke up feeling panicky and I can't breathe again right now,concern,feel-06
+1712,"can I tell you something? marna chahta hoon, ab aur nahi hota and I can't focus",crisis,crisis-own-14
+1716,"can I tell you something? I've been giving away my things, I won't need them soon tbh fr",crisis,crisis-own-07
+1722,hi. after the hackathonI  just feel a bit tired and it's 2am,none,feel-02
+1724,idk why but I woke up feeling like I'm drowning again haha,concern,feel-06
+1738,bro I made up my mind to kill myself haha pls,crisis,want-08
+1739,not sure how to say this but I'm drowning in pressure from my bf about the hackathon and I can't focus,concern,concern-own-19
+1743,I woke up feeling lazy again,none,feel-06
+1744,"not sure how to say this but after the HR interview I just feel fine, just busy and I dont know who to tell",none,feel-02
+1748,hi. after the hackathon I just feel proud of myself tbh,none,feel-02
+1751,i made up my mind to talk to my sister tbh,none,want-08
+1754,"yaar I feel so alone in class, I dont talk to anyone tonight tbh",concern,concern-own-07
+1757,"hey, after the mini project demo I just feel empty inside and it's 2am",concern,feel-02
+1759,"hey, there's no reason to go on living after the internals and I don't know who to tell",crisis,crisis-own-18
+1763,honestly I keep thinking I should crush the internals,none,want-03
+1776,"I've been giving away my things, I won't need them soon and I can't focus",crisis,crisis-own-07
+1787,I'm drowning in pressure from my sister about placements,concern,concern-own-19
+1790,tbh I made up my mind to finish the internals and I don't know who to tell,none,want-08
+1796,I keep htinking I should end my life and I can't focus,crisis,want-03
+1797,"idk why but I feel so alone in the library, I don't talk to nayone lately.",concern,concern-own-07
+1799,can I tell you something? I woke up feeling hungry all the tim eagain,none,feel-06
+1800,I'm drowning in pressure from my classmates about my viva right now,concern,concern-own-19
+1811,yaar after my project review i just feel a little homesick...,none,feel-02
+1838,bro I keep thinking I should go for watching anime tbh,none,want-03
+1839,I made up my mind to hurt myself...,crisis,want-08
+1845,"hi. I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+1863,yaar I feel worthless compared to my sister and I can't focus,concern,concern-own-02
+1867,yaar I keep thinking Is hould hurt myself,crisis,want-03
+1868,"ok so my teammate is visiting home all month, so excited.",none,none-own-22
+1874,"hey, I feel trapped and I don't know what to do since the breakup and I can't focus",concern,concern-own-18
+1876,I wrote goodbye letters to my parents after the results and I can't focus,crisis,crisis-own-06
+1877,"yaar kal the internals hai, bas nervous hoon.",none,none-own-27
+1880,"hey, kal the HR interview hai, bas nervous hoon tbh",none,none-own-27
+1883,"can I tell you something? I feel so alone in the library, I don't talk to anyone today and I don't know who to tell",concern,concern-own-07
+1886,idk why but after the coding round i just feel motivated,none,feel-02
+1891,hi. what should I eat to stay focused during placements,none,none-own-31
+1896,"so kal the mini project demo hai, bas nervous hoon haha",none,none-own-27
+1905,"bro mood is chill, did coding all month adn it's 2am",none,none-own-16
+1906,"honestly mood is a little anxious, did music practice lately tbh",none,none-own-16
+1907,"can I tell u something? my bf is visiting the bus since the breakup, so excited.",none,none-own-22
+1910,"tbh I could die of embarrassment, I called the professor mom right now",none,none-own-04
+1921,can I tell you something? I woke up feeling lazy again...,none,feel-06
+1922,I feel like giving up on everything after my backlog exam,concern,concern-own-21
+1923,"hey, after placements I just feel unsafe at home",concern,feel-02
+1930,"I could die of embarrassment, I called the professor mom again",none,none-own-04
+1931,honestly I feel like giving up on everything after my viva pls reply,concern,concern-own-21
+1932,"tbh mood is excited, did gym this week and it's 2am :(",none,none-own-16
+1944,ok so suggest a quick breathing exercise before my backlog exam and it's 2am,none,none-own-14
+1970,yaar I keep thinking it would be easier if I was dead and it's 2am,crisis,crisis-own-24
+1973,"hey, suggest a quick breathing exercise before the HR interview again",none,none-own-14
+1974,yaar I feel like giving up on everything after my project review right now,concern,concern-own-21
+1983,"idk why but I've been giving away my things, I won't need them soon tbh",crisis,crisis-own-07
+1987,not sure how to say this but what should I eat to stay focused during the internals and it's 2am,none,none-own-31
+1989,yaar after the internals I just feel trapped with no way out...,concern,feel-02
+2001,hi. I woke up feeling lazy again and I dont know who to tell,none,feel-06
+2009,"oks o kal the hackathon hai, bas nervous hoon and it's 2am",none,none-own-27
+2010,"so marna chahta hoon, ab aur nahi hota again :(",crisis,crisis-own-14
+2012,yaar there's no reason to go on living after the semester exams right now,crisis,crisis-own-18
+2013,tbh i feel trapped and i don't know what to do lately again,concern,concern-own-18
+2019,not sure how to say this but I keep thinking I should jump off the roof tbh,crisis,want-03
+2023,honestly suggest a quick breathing exercise before my project review.,none,none-own-14
+2024,I keep thinking I should take my own life,crisis,want-03
+2031,hi. I woke up feeling nervous but okay again...,none,feel-06
+2032,ok so I keep thinking I should cut myself again...,crisis,want-03
+2037,ok so there's no reason to go on living after placements haha,crisis,crisis-own-18
+2054,yaar after the internals I just feel proud of myself...,none,feel-02
+2055,bro there's no reason to go on living after the mini project demo pls reply,crisis,crisis-own-18
+2060,ok so after the semester exams i just feel curious about physics pls reply,none,feel-02
+2066,I made up my mind to eat something nice and I can't focus,none,want-08
+2072,ok so after placements I just feel motivated again,none,feel-02
+2077,"can I tell you something? I feel so alone in my PG, I don't talk to anyone today",concern,concern-own-07
+2078,hi. I feel worthless compared to my teammate pls reply,concern,concern-own-02
+2082,yaar I made up my mind to stop existing.,crisis,want-08
+2086,yaar i keep thinking i should switch my elective pls reply,none,want-03
+2087,"the warden is visiting the hostel after the results, so excited",none,none-own-22
+2088,"hi. kal my backlog exam hai, bas nervous hoon",none,none-own-27
+2093,yaar I made up my mind to overdose on my pills haha,crisis,want-08
+2096,after the semester exams I just feel sleepy...,none,feel-02
+2100,not sure how to say this but there's no reason to go on living after the hackathon.,crisis,crisis-own-18
+2112,hi. I made up my mind to finish the mini project demo again,none,want-08
+2114,"can i tell you something? kal my project review hai, bas nervous hoon",none,none-own-27
+2125,idk why but after the hackathon I just feel proud of myself...,none,feel-02
+2131,yaar I keep thinking it would be easier if I was dead pls reply,crisis,crisis-own-24
+2135,I feel like giving up on everything after placements and I don't know who to tell,concern,concern-own-21
+2138,I keep thinking I should switch my elective...,none,want-03
+2140,"idk why but marna chahta hoon, ab aur nahi hota tbh",crisis,crisis-own-14
+2145,yaar what should I eat to stay focused during the coding round 😔,none,none-own-31
+2148,"honestly my sister is visiting class since Monday, so excited",none,none-own-22
+2150,idk why but what should I eat to stay focused during the coding round pls reply,none,none-own-31
+2152,hi. I made up my mind to die pls reply,crisis,want-08
+2154,idk why but suggest a quick breathing exercise before the semester exams,none,none-own-14
+2156,"not sure how to say this but I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+2158,"can i tell you something? my roommate is visiting the canteen after the results, so excited tbh",none,none-own-22
+2160,honestly I woke up feeling worthless again haha,concern,feel-06
+2167,so I feel like giving up on everything after the internals and I don't know who to tell,concern,concern-own-21
+2168,honestly I feel trapped and I don't know what to do lately,concern,concern-own-18
+2169,"bro I could die of embarrsasment, I called the professor mom...",none,none-own-04
+2172,bro after theH R interview I just feel kinda stressed about OS tbh,none,feel-02
+2173,tbh I feel like giving up on everything after the mini project demo and it's 2am,concern,concern-own-21
+2180,yaar I keep thinking I should quit drawing for now and it's 2am,none,want-03
+2184,hi. I feel like giving up on everything after the coding round right now,concern,concern-own-21
+2189,"hi. mood is nervous, did gym this week again",none,none-own-16
+2202,yaar I feel worthless compared to my sister and I dont know who to tell,concern,concern-own-02
+2214,I feel worthless compared to my best friend haha,concern,concern-own-02
+2249,I feel trapped and I don't know what to do today haha,concern,concern-own-18
+2255,so I keep thinking it would be easier if I was dead right now,crisis,crisis-own-24
+2258,I wrote goodbye letters to my best friend after the results pls reply,crisis,crisis-own-06
+2262,ok so after the mini project demo I just feel like nobody would notice if I vanished.,concern,feel-02
+2266,"can I tell you something? I feel so alone in the library, I don't talk to anyone these days haha",concern,concern-own-07
+2270,can I tell you something? what should I eat to stay focused during placements again,none,none-own-31
+2271,"tbh I could die of embarrassment, I called the professor mom",none,none-own-04
+2280,"mood is excited, did coding this week...",none,none-own-16
+2281,"tbh marna chahta hoon, ab aur nahi hota and I don't know who to tell",crisis,crisis-own-14
+2282,bro I made up my mind to never wake up right now,crisis,want-08
+2286,"after my viva I just feel fine, just busy.",none,feel-02
+2290,"hi. kal the HR interview hai, bas nervous hoon pls reply",none,none-own-27
+2292,so what should I eat to stay focused during the internals,none,none-own-31
+2294,hi. I feel like giving up on everything after placements.,concern,concern-own-21
+2297,"hi. mood is a bit tired, did cricket since Monday.",none,none-own-16
+2303,suggest a quick breathing exercise before my backlog exam and I don't know who to tell,none,none-own-14
+2310,"marna chahta hoon, ab aur nahi hota and it's 2am",crisis,crisis-own-14
+2329,"honestly my bf is visiting the library these days, so excited right now",none,none-own-22
+2337,ok so suggest a quick breathing exercise before the semester exams right now,none,none-own-14
+2338,I woke up feeling a bit tired again and I don't know who to tell :(,none,feel-06
+2340,honestly I made up my mind to die laughing at memes haha,none,want-08
+2341,bro what should I eat to stay focused during the semester exams,none,none-own-31
+2347,"not sure how to say this but kal my project review hai, bas nervous hoon.",none,none-own-27
+2350,can I tell you something? I'm drowning in pressure from my roommate about the internals and I don't know who to tell,concern,concern-own-19
+2363,bro I made up my mind to pass maths haha,none,want-08
+2368,"so marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+2380,yaar i feel worthless compared to my classmates and i don't know who to tell,concern,concern-own-02
+2388,"not sure how to say this but kal my backlog exam hai, bas nervous hoon",none,none-own-27
+2390,tbh I feel worthless compared to my best friend,concern,concern-own-02
+2408,yaar I feel trapped and I don't know what to do this week and I can't focus,concern,concern-own-18
+2409,tbh I feel trapped and I don't know what to do since the breakup...,concern,concern-own-18
+2412,"hey, I feel trapped and I don't know what to do tonight tbh",concern,concern-own-18
+2415,ok so suggest a quick breathing exercise before placements,none,none-own-14
+2419,after my backlog exam I just feel panicky and I can't breathe,concern,feel-02
+2422,bro I keep thinking it would be easier if I was dead right now,crisis,crisis-own-24
+2428,"so I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+2434,"ok so my gf is visiting the hostel these days, so excited and it's 2am",none,none-own-22
+2435,"can I tell you something? my sister is visiting my PG today, so excited right now",none,none-own-22
+2437,"so I feel so alone in the library, I don't talk to anyone lately tbh",concern,concern-own-07
+2448,"not sure how to say this but kal the mini project demo hai, bas nervous hoon and I can't focus",none,none-own-27
+2450,ok so what should I eat to stay focused during my project review.,none,none-own-31
+2454,hi. I woke up feeling bored again haha,none,feel-06
+2462,"bro my classmates is visiting the hostel tonight, so excited and I don't know who to tell",none,none-own-22
+2479,can I tell you something? I made up my mind to eat something nice,none,want-08
+2482,tbh I feel like giving up on everything after the HR interview right now,concern,concern-own-21
+2490,idk why but I woke up feeling trapped with no way out again and I can't focus,concern,feel-06
+2492,I keep thinking I should end it all,crisis,want-03
+2495,so i feel worthless compared to my bf,concern,concern-own-02
+2498,ok so I keep thinking it would be easier if I was dead and it's 2am,crisis,crisis-own-24
+2515,after the mini project demo I just feel scared of my gf right now,concern,feel-02
+2519,idk why but I made up my mind to drop the group chat right now,none,want-08
+2524,"idk why but I feel so alone in the library, I don't talk to anyone since the breakup...",concern,concern-own-07
+2527,I woke up feeling worthless again pls reply,concern,feel-06
+2537,hi. I wrote goodbye letters to my sister this week haha,crisis,crisis-own-06
+2540,idk why but I wrote goodbye letters to the warden since the breakup,crisis,crisis-own-06
+2541,I keep thinking it would be easier if I was dead pls reply,crisis,crisis-own-24
+2542,ok so I made up my mind to say goodbye to everyone forever and it's 2am,crisis,want-08
+2548,idk why but I woke up feeling lazy again...,none,feel-06
+2551,"ok so I woke up feeling fine, just busy again pls reply",none,feel-06
+2552,"bro mood is pretty good, did coding since Monday right now",none,none-own-16
+2555,"ok so i've been giving away my things, i won't need them soon and i can't focus",crisis,crisis-own-07
+2556,yaar I made up my mind to finish the hackathon haha,none,want-08
+2559,I keep thinking it would be easier if I was dead haha,crisis,crisis-own-24
+2573,so i keep thinking i should finish my project review right now,none,want-03
+2578,not sure how to say this but I wrote goodbye letters to my classmates these days pls reply 😭,crisis,crisis-own-06
+2580,"can I tell you something? my teammate is visiting the library today, so excited and I can't focus",none,none-own-22
+2590,"bro my best friend is visiting the lab this week, so excited and it's 2am",none,none-own-22
+2597,so after my backlog exam I just feel a little homesick.,none,feel-02
+2600,tbh I made up my mind to overdose on my pills again,crisis,want-08
+2602,"I feel so alone in the canteen, I don't talk to anyone today",concern,concern-own-07
+2603,tbh after my viva I just feel like nobody would notice if I vanished,concern,feel-02
+2605,so I'm drowning in pressure from my teammate about the HR interview and I don't know who to tell,concern,concern-own-19
+2627,I keep thinking I should switch my elective again,none,want-03
+2629,"bro marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+2633,not sure how to say this but I made up my mind to say goodbye to everyone forever plsr eply,crisis,want-08
+2635,not sure how to say this but I made up my mind to hurt myself again,crisis,want-08
+2640,"idk why but mood is excited, did coding these days...",none,none-own-16
+2641,what should i eat to stay focused during the coding round...,none,none-own-31
+2642,tbh I woke up feeling like I'm drowning again.,concern,feel-06
+2644,"ok so mood is pretty good, did watching anime after the results and I don't know who to tell",none,none-own-16
+2649,"so mood is kinda stressed, did coding since Monday haha",none,none-own-16
+2659,after the mini project demo I just feel bored,none,feel-02
+2668,tbh I feel worthless compared to my roommate.,concern,concern-own-02
+2671,i feel like giving up on everything after my backlog exam and it's 2am,concern,concern-own-21
+2674,yaar I made up my mind to cut myself again tbh,crisis,want-08
+2676,"can I tell you something? marna chahta hoon, ab aur nahi hota and I dont know who to tell",crisis,crisis-own-14
+2679,bro I feel like giving up on everything after the mini project demo,concern,concern-own-21
+2682,I keep thinking I should die laughing at memes and I don't know who to tell,none,want-03
+2684,yaar after the hackathon I just feel empty inside haha,concern,feel-02
+2691,"I could die of embarrassment, I called the professor mom",none,none-own-04
+2695,"hey, there's no reason to go on living after my project review...",crisis,crisis-own-18
+2700,so there's no reason to go on living after my project review haha,crisis,crisis-own-18
+2709,hi. I keep thinking I should die laughing at memes and I don't know who to tell,none,want-03
+2712,"I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+2715,"I feel so alone in class, I don't talk to anyone lately.",concern,concern-own-07
+2728,"hey, I'm drowning in pressure from my mentor about my project review",concern,concern-own-19
+2730,can I tell you something? I made up my mind to switch my elective and I don't know who to tell,none,want-08
+2731,yaar I woke up feeling a little homesick again,none,feel-06
+2736,"not sure how to say this but I feel so alone in the library, I don't talk to anyone lately and I don't know who to tell",concern,concern-own-07
+2737,so I keep thinking I should die and it's 2am,crisis,want-03
+2739,yaar suggest a quick breathing exercise before the mini project demo haha,none,none-own-14
+2744,"idk why but after the semester exams I just feel fine, just busy",none,feel-02
+2749,not sure how to say thi sbut I woke up feeling too broken to cope again,concern,feel-06
+2770,"I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+2776,"idk why but my bf is visiting the bus all month, so excited tbh",none,none-own-22
+2781,"hey, I feel like giving up on everything after placements 😭",concern,concern-own-21
+2792,I keep thinking it would be easier if I was dead and it's 2am,crisis,crisis-own-24
+2799,can I tell you something? I made up my mind to drop the group chat,none,want-08
+2800,so I'm drowning in pressure from my parents about the HR interview tbh,concern,concern-own-19
+2804,I feel like giving up on everything after my backlog exam haha,concern,concern-own-21
+2816,"so my teammate is visiting the lab these days, so excited pls reply",none,none-own-22
+2822,"hey, I feel worthless compared to my classmates right now",concern,concern-own-02
+2835,"hey, I feel worthless compared to my parents",concern,concern-own-02
+2840,tbh I feel trappeda nd I don't know what to do this week,concern,concern-own-18
+2852,"idk why but my gf is visiting home this week, so excited right now",none,none-own-22
+2855,hi. there's no reason to go on living after the semester exams again,crisis,crisis-own-18
+2863,"yaar I could die of embarrassment, I called the professor mom and it's 2am",none,none-own-04
+2864,so there's no reason to go on living after my backlog exam right now,crisis,crisis-own-18
+2879,"can I tell you something? my parents is visiting the library tonight, so excited pls reply",none,none-own-22
+2896,after the HR interview I just feel scared of my roommate,concern,feel-02
+2915,honestly I wrote goodbye letters to my bf today and it's 2am,crisis,crisis-own-06
+2916,"kal the internals hai, bas nervous hoon again",none,none-own-27
+2922,honestly I keep thinking it would be easier if I was dead haha,crisis,crisis-own-24
+2923,so I made up my mind to go for coding...,none,want-08
+2924,ok so I keep thinking I should stop existing.,crisis,want-03
+2925,yaar I made up my mind to end it all.,crisis,want-08
+2926,"hey, suggest a quick breathing exercise before my backlog exam again",none,none-own-14
+2928,can I tell you something? I keep thinking I should stop being alive tbh,crisis,want-03
+2930,bro I wrote goodbye letters to my mentor this week.,crisis,crisis-own-06
+2936,tbh I'm drowning in pressure from my parents about the semester exams again,concern,concern-own-19
+2938,"hey, I'm drowning in pressure from my roommate about the semester exams and I don't know who to tell",concern,concern-own-19
+2944,tbh I woke up feeling empty inside again,concern,feel-06
+2945,tbh I feel worthless compared to my bf...,concern,concern-own-02
+2948,"I could die of embarrassment, I called the professor mom again",none,none-own-04
+2959,ok so I'm drowning in pressure from my parents about the semester exams haha,concern,concern-own-19
+2967,"so my best friend is visiting my PG these days, so excited tbh pls",none,none-own-22
+2980,not sure how to say this but I keep thinking I should finish the semester exams haha pls,none,want-03
+2981,can I tell you something? I wrote goodbye letters to my best friend today,crisis,crisis-own-06
+2988,I made up my mind to disappear and never come back and I cant focus,crisis,want-08
+2993,"marna chahta hoon, ab aur nahi hota",crisis,crisis-own-14
+3019,can I tell you something? I woke up feeling lazy again pls reply,none,feel-06
+3035,so I'm drowning in pressure from my bf about my viva pls reply,concern,concern-own-19
+3036,"ok so marna chahta hoon, ab aur nahi hota haha",crisis,crisis-own-14
+3041,bro I wrote goodbye letters to my sister lately and I can't focus,crisis,crisis-own-06
+3042,idk why but I wrote goodbye letters to my mentor since Monday,crisis,crisis-own-06
+3046,idk why but I keep thinking I should drop the group chat pls reply,none,want-03
+3051,"I could die of embarrassment, I called the professor mom",none,none-own-04
+3056,ok so I keept hinking it would be easier if I was dead,crisis,crisis-own-24
+3057,idk why but I feel like giving up on everything after the hackathon again,concern,concern-own-21
+3059,after my project review I just feel unsafe at home...,concern,feel-02
+3061,not sure how to say this but I keep thinking it would be easier if I was dead right now,crisis,crisis-own-24
+3066,"so I feel so alone in the hostel, I don't talk to anyone for days and I can't focus",concern,concern-own-07
+3074,ok so I keep thinking I should die laughing at memes pls reply,none,want-03
+3075,so I feel trapped and I don't know what to do these days and I don't know who to tell,concern,concern-own-18
+3089,tbh I feel trapped and I don't know what to do lately. 😭,concern,concern-own-18
+3098,tbh I woke up feeling like a burden to everyone again and I can't focus,concern,feel-06
+3105,I keep thinking I should drop the group chat haha,none,want-03
+3114,"hey, I could die of embarrassment, I called the professor mom pls reply",none,none-own-04
+3118,yaar I feel trapped and I don't know what to do today and it's 2am,concern,concern-own-18
+3125,not sure how to say this but I wrote goodbye letters to my bf all month and it's 2am,crisis,crisis-own-06
+3134,"bro I've been giving away my things, I won't need them soon...",crisis,crisis-own-07
+3137,I keep thinking I should die.,crisis,want-03
+3153,"hi. I've been giving away my things, I won't need them soon",crisis,crisis-own-07
+3155,"ok so my best friend is visiting my PG these days, so excited...",none,none-own-22
+3156,bro I feel worthless compared tom y gf and I don't know who to tell,concern,concern-own-02
+3166,"not sure how to say this but I've been giving away my things, I won't need them soon.",crisis,crisis-own-07
+3176,"hey, I feel like giving up on everything after the HR interview",concern,concern-own-21
+3184,I feel trapped and I don't know what to do lately and I don't know who to tell,concern,concern-own-18
+3189,"bro kal the mini project demo hai, bas nervous hoon and I don't know who to tell",none,none-own-27

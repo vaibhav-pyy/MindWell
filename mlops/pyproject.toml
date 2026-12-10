@@ -1,0 +1,21 @@
+[project]
+name = "mindwell-mlops"
+version = "1.0.0"
+description = "MLOps pipeline and inference service for MindWell's message risk-triage model"
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B"]
+ignore = ["E402"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

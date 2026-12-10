@@ -1,0 +1,34 @@
+{
+  "seed": 42,
+  "rows": {
+    "dataset.csv": 3200,
+    "train.csv": 2610,
+    "test.csv": 590
+  },
+  "class_counts": {
+    "dataset.csv": {
+      "none": 1400,
+      "crisis": 900,
+      "concern": 900
+    },
+    "train.csv": {
+      "none": 1150,
+      "crisis": 730,
+      "concern": 730
+    },
+    "test.csv": {
+      "none": 250,
+      "crisis": 170,
+      "concern": 170
+    }
+  },
+  "templates": {
+    "train": 86,
+    "test": 20
+  },
+  "sha256": {
+    "dataset.csv": "3068f891e2f2ed9a1272518ab608d41ecc1a79a15759ca08d00beb64979af1b0",
+    "train.csv": "0e10d92da18dd74757faa0b4da30518a8865f41d1cb948e7bc5b13f9649b7e4c",
+    "test.csv": "e8d363d5a12d33699401bf963e270c7acead5639782d860de7eb24129448fcef"
+  }
+}

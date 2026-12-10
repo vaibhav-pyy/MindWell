@@ -1,0 +1,8 @@
+.venv/
+mlruns.db
+mlruns/
+mlartifacts/
+logs/*.jsonl
+__pycache__/
+*.egg-info/
+.ruff_cache/

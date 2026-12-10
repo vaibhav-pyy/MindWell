@@ -1,0 +1,37 @@
+# Single source of truth for every stage. Change a value here, rerun the pipeline, and MLflow records the new run.
+seed: 42
+
+data:
+  # Messages per class. Total = 3200, well above the 1000-instance minimum.
+  per_class: {none: 1400, concern: 900, crisis: 900}
+  noise_rate: 0.25        # share of messages given a typo, slang or emoji, like real chat
+  test_size: 0.2          # held out by TEMPLATE, so test sentences have shapes the model never saw
+
+features:
+  word_ngrams: [1, 2]
+  char_ngrams: [3, 5]
+  min_df: 2
+  max_features: 20000
+  analysis_top_k: 25      # terms reported by the chi-square and ANOVA F-test analysis
+  svd_components: 50      # LSA components used for the variance analysis
+
+experiments:
+  cv_folds: 5             # GroupKFold over templates
+  candidates:
+    - {name: logreg, C: [0.5, 2.0, 8.0]}
+    - {name: linear_svm, C: [0.1, 0.5, 2.0]}
+    - {name: complement_nb, alpha: [0.1, 0.5]}
+    - {name: random_forest, n_estimators: [300]}
+
+# The automated gate. CI fails, and nothing is registered, if the chosen model misses any of these.
+# It checks what actually ships: MindWell's rule screen plus the model, combined escalate-only.
+quality_gate:
+  model_crisis_recall_target: 0.95   # the crisis threshold is tuned in cross-validation to reach this
+  min_system_crisis_recall: 0.95     # missing a crisis message is the costly error
+  max_none_to_crisis_rate: 0.15      # false alarms show a support panel: acceptable, but kept in check
+  min_model_macro_f1: 0.75
+  hard_cases_min_pass: 0.85          # hand-written idioms, indirect warning signs and Hinglish
+
+registry:
+  model_name: mindwell-risk-triage
+  alias: champion
