@@ -93,7 +93,7 @@ jobs:
         run: |
           pip install -r mlops/requirements-serve.txt requests==2.34.2 && pip install --no-deps -e mlops
           cd mlops && python -m mindwell_mlops.simulate --source test --n 300
-          docker cp triage:/app/mlops/logs/inference.jsonl logs/inference.jsonl
+          mkdir -p logs && docker cp triage:/app/mlops/logs/inference.jsonl logs/inference.jsonl
           python -m mindwell_mlops.monitor
       - if: always()
         run: docker logs triage | tail -n 50
