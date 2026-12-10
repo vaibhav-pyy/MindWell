@@ -1,0 +1,6 @@
+# Pipeline: data generation, analysis, training, MLflow tracking and registry.
+-r requirements-serve.txt
+mlflow==2.22.0
+SQLAlchemy==2.0.41
+matplotlib==3.10.3
+requests==2.34.2

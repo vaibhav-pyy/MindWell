@@ -1,0 +1,22 @@
+# One-click launch from the repository root:   docker compose -f mlops/docker-compose.yml up --build
+#   http://localhost:8000/docs   triage service (Swagger UI)
+#   http://localhost:5000        MLflow UI with the experiment sweep and model registry
+services:
+  triage:
+    build:
+      context: ..
+      dockerfile: mlops/Dockerfile
+      target: serve
+    ports: ["8000:8000"]
+    volumes: ["./logs:/app/mlops/logs"]   # inference logs stay on the host for monitoring
+    restart: unless-stopped
+
+  mlflow:
+    build:
+      context: ..
+      dockerfile: mlops/Dockerfile
+      target: train
+    command: >
+      sh -c "python -m mindwell_mlops.pipeline &&
+             mlflow ui --backend-store-uri sqlite:////app/mlops/mlruns.db --host 0.0.0.0 --port 5000"
+    ports: ["5000:5000"]
