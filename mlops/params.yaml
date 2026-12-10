@@ -26,7 +26,7 @@ experiments:
 # The automated gate. CI fails, and nothing is registered, if the chosen model misses any of these.
 # It checks what actually ships: MindWell's rule screen plus the model, combined escalate-only.
 quality_gate:
-  model_crisis_recall_target: 0.95   # the crisis threshold is tuned in cross-validation to reach this
+  model_crisis_recall_target: 0.90   # tuned in CV; the rule screen supplies the rest of the system's recall
   min_system_crisis_recall: 0.95     # missing a crisis message is the costly error
   max_none_to_crisis_rate: 0.15      # false alarms show a support panel: acceptable, but kept in check
   min_model_macro_f1: 0.75

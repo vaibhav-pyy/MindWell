@@ -2,8 +2,8 @@
   "seed": 42,
   "rows": {
     "dataset.csv": 3200,
-    "train.csv": 2610,
-    "test.csv": 590
+    "train.csv": 2609,
+    "test.csv": 591
   },
   "class_counts": {
     "dataset.csv": {
@@ -12,23 +12,23 @@
       "concern": 900
     },
     "train.csv": {
-      "none": 1150,
-      "crisis": 730,
-      "concern": 730
+      "none": 1138,
+      "concern": 739,
+      "crisis": 732
     },
     "test.csv": {
-      "none": 250,
-      "crisis": 170,
-      "concern": 170
+      "none": 262,
+      "crisis": 168,
+      "concern": 161
     }
   },
   "templates": {
-    "train": 86,
-    "test": 20
+    "train": 99,
+    "test": 23
   },
   "sha256": {
-    "dataset.csv": "3068f891e2f2ed9a1272518ab608d41ecc1a79a15759ca08d00beb64979af1b0",
-    "train.csv": "0e10d92da18dd74757faa0b4da30518a8865f41d1cb948e7bc5b13f9649b7e4c",
-    "test.csv": "e8d363d5a12d33699401bf963e270c7acead5639782d860de7eb24129448fcef"
+    "dataset.csv": "3e800c0fcb3e118b77cc7595ed3dcd8c6cb617c5a6d7f7ab38829b4a40344d9c",
+    "train.csv": "8b7281581ed088ef5cdd01117eaef26ee79ee006a0b3382b73fd79ebe59324d0",
+    "test.csv": "873d55fc219d7cc58cc8b4c8f048565eab863005335bbe51ec701e817b27bcea"
   }
 }

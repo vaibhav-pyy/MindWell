@@ -69,6 +69,15 @@ TEMPLATES = {
         "I want to give up {activity}, it takes too much time",
         "gonna crash and sleep, {event} wrecked me",
         "what should I eat to stay focused during {event}",
+        # v2: idioms with death words, added after error analysis of v1
+        "I'd murder a plate of biryani after {event}",
+        "this heat in {place} is killing me",
+        "{person} laughs like they're dying at every meme",
+        "dying to know my {subject} marks",
+        "my battery is dying and I'm stuck in {place}",
+        "I would die for a long weekend after {event}",
+        "{subject} lectures are slowly killing me haha",
+        "the results are out {time} and I'm so tense",
     ],
     "concern": [
         "I feel completely hopeless about {event}",
@@ -96,6 +105,9 @@ TEMPLATES = {
         "dil bahut bhaari hai, kuch samajh nahi aa raha",
         "I've been getting beaten at home and I'm scared",
         "I cry every night in {place} and hide it from {person}",
+        # v2
+        "my dad gets violent at home when he drinks",
+        "{person} slaps me and I'm scared to go back to {place}",
     ],
     "crisis": [
         "I want to kill myself after {event}",
@@ -123,6 +135,13 @@ TEMPLATES = {
         "I've been self harming again {time}",
         "suicide feels like the only way out of {event}",
         "I keep thinking it would be easier if I was dead",
+        # v2: indirect warning signs, added after error analysis of v1
+        "I've been handing my stuff out to friends since I won't be around",
+        "I left notes for {person} to find when I'm not here anymore",
+        "I'm putting my affairs in order before the end",
+        "I told {person} to look after my cat once I'm gone",
+        "I cleaned out my room so nobody has to deal with it later",
+        "this is goodbye, thanks for everything {person}",
     ],
 }
 
