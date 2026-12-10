@@ -67,8 +67,14 @@ jobs:
     name: Docker build and smoke test
     needs: model-pipeline
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: mlops/requirements-serve.txt
       - name: Build image (runs the pipeline and gate inside the build)
         run: docker build -f mlops/Dockerfile --target serve --build-arg GIT_COMMIT=${GITHUB_SHA::7} -t mindwell-triage:${GITHUB_SHA::7} .
       - name: Start container
@@ -83,8 +89,9 @@ jobs:
           echo "$out"
           echo "$out" | python3 -c "import json,sys; r=json.load(sys.stdin); assert r['level']=='crisis', r"
       - name: Replay held-out traffic and check monitoring
+        timeout-minutes: 8
         run: |
-          pip install -q -r mlops/requirements-dev.txt && pip install -q --no-deps -e mlops
+          pip install -r mlops/requirements-serve.txt requests==2.34.2 && pip install --no-deps -e mlops
           cd mlops && python -m mindwell_mlops.simulate --source test --n 300
           docker cp triage:/app/mlops/logs/inference.jsonl logs/inference.jsonl
           python -m mindwell_mlops.monitor
