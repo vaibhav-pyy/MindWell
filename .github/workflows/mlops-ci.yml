@@ -43,7 +43,7 @@ jobs:
       - name: Install pinned dependencies
         run: pip install -r requirements-dev.txt && pip install --no-deps -e .
       - name: Secret scan
-        run: bash scripts/check_secrets.sh
+        run: bash mlops/scripts/check_secrets.sh
         working-directory: .
       - name: Lint
         run: ruff check src tests
