@@ -1,25 +1,25 @@
 {
-  "requests": 401,
+  "requests": 400,
   "degraded_rate": 0.0,
   "latency_ms": {
-    "p50": 3.701,
+    "p50": 4.025,
     "p95": 5.39,
-    "p99": 7.193
+    "p99": 7.22
   },
   "level_share": {
-    "none": 0.389,
-    "concern": 0.2394,
-    "crisis": 0.3716
+    "none": 0.39,
+    "concern": 0.24,
+    "crisis": 0.37
   },
   "training_share": {
     "none": 0.4362,
     "concern": 0.2833,
     "crisis": 0.2806
   },
-  "rule_vs_model_disagreement": 0.4389,
-  "length_psi": 0.1453,
+  "rule_vs_model_disagreement": 0.4375,
+  "length_psi": 0.1458,
   "model_versions": {
-    "1": 401
+    "1": 400
   },
   "alerts": []
 }

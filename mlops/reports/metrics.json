@@ -1,16 +1,16 @@
 {
   "name": "mindwell-risk-triage",
-  "registry_version": 1,
+  "registry_version": 3,
   "alias": "champion",
-  "mlflow_run_id": "eb5a3ac92f444a76b75faed931a65fab",
-  "git_commit": "4a79c30",
+  "mlflow_run_id": "d896651a06cd4006a1dff8169fba155d",
+  "git_commit": "ce83c3b",
   "model": "linear_svm",
   "hyperparameters": {
     "C": 2.0
   },
   "crisis_threshold": 0.1,
   "data_sha256": "3e800c0fcb3e118b77cc7595ed3dcd8c6cb617c5a6d7f7ab38829b4a40344d9c",
-  "trained_at": "2026-12-10T14:09:23Z",
+  "trained_at": "2026-12-10T14:29:36Z",
   "labels": [
     "none",
     "concern",
@@ -37,7 +37,7 @@
     "rule_hard_pass_rate": 0.5882,
     "system_hard_pass_rate": 0.8824,
     "crisis_threshold": 0.1,
-    "latency_ms_per_msg": 0.1372,
+    "latency_ms_per_msg": 0.1553,
     "gate_passed": 1.0
   },
   "cv": {
@@ -46,7 +46,7 @@
     "cv_concern_recall": 0.6616,
     "cv_none_to_crisis_rate": 0.0787,
     "cv_accuracy": 0.8284,
-    "cv_seconds": 3.4963
+    "cv_seconds": 3.1858
   },
   "gate": {
     "model_crisis_recall_target": 0.9,

@@ -10,11 +10,11 @@
     "concern": 29
   },
   "latency_ms": {
-    "mean": 4.873,
-    "p95": 6.687
+    "mean": 5.395,
+    "p95": 7.36
   },
-  "wall_seconds": 1.33,
-  "throughput_msgs_per_s": 150.6,
-  "service_memory_mb": 169.9,
+  "wall_seconds": 1.48,
+  "throughput_msgs_per_s": 135.5,
+  "service_memory_mb": 168.9,
   "cost_note": "CPU only, no GPU or paid API call per message"
 }
