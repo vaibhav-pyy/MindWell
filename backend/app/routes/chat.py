@@ -5,7 +5,7 @@ from flask import Blueprint, current_app, g
 from ..extensions import db, limiter, user_or_ip
 from ..models import Activity, Conversation, EmergencyContact, MemoryItem, Message, utcnow
 from ..security import student_required
-from ..services import ai_validation, memory, prompts, recommendations, safety
+from ..services import ai_validation, memory, prompts, recommendations, safety, triage_client
 from ..services.gemini import AIUnavailable, get_ai, to_contents
 from ..utils import ApiError, iso, json_body, ok, req_str
 
@@ -98,6 +98,12 @@ def send_message(conv_id):
     conv = own_conversation(conv_id)
     text = req_str(json_body(), "content", max_len=current_app.config["MAX_MESSAGE_CHARS"], label="Message")
     rule_level = safety.screen(text)
+    # 0) Optional ML second opinion (escalate-only). The fixed crisis response below stays rule-driven; a model
+    #    flag shows the support panel and asks Gemini to check on the student, but never replaces its reply.
+    screen_level = rule_level
+    model_level = triage_client.check(text) if rule_level != "crisis" else None
+    if model_level in ("concern", "crisis"):
+        screen_level = "concern"
     support_cfg = current_app.config["SUPPORT"]
 
     # 1) Crisis language: fixed safety response, no AI call, support panel shown. Nobody is contacted.
@@ -121,7 +127,7 @@ def send_message(conv_id):
     if not g.user.student_profile.ai_processing_consent:
         raise ApiError("To chat with the AI companion, please allow AI processing in Privacy settings. "
                        "Support options and helplines are available without it.", 403, "ai_consent_required",
-                       {"safety": _support_payload(rule_level)})
+                       {"safety": _support_payload(screen_level)})
 
     catalog = {a.slug: a for a in Activity.query.filter(Activity.slug.isnot(None), Activity.is_active).all()}
     catalog_text = "\n".join(f"- {slug}: {a.title} ({a.duration_minutes} min, {a.category})"
@@ -130,8 +136,8 @@ def send_message(conv_id):
     system = prompts.CHAT_SYSTEM + "\n\nActivity catalog (slug: title):\n" + catalog_text
     if preamble:
         system += "\n\nContext for continuity:\n" + preamble
-    if rule_level == "concern":
-        system += ("\n\nSafety note from MindWell's rule-based screen: the latest message may indicate serious "
+    if screen_level == "concern":
+        system += ("\n\nSafety note from MindWell's safety screen: the latest message may indicate serious "
                    "distress. Gently check whether the student is safe and mention that human support is available.")
 
     history = memory.recent_history(conv, current_app.config["CHAT_CONTEXT_MESSAGES"] - 1)
@@ -143,9 +149,9 @@ def send_message(conv_id):
     except AIUnavailable as exc:
         # Nothing is stored and no substitute reply is invented; the UI keeps the text for retry.
         raise ApiError(exc.message, 503, "ai_unavailable",
-                       {"reason": exc.reason, "safety": _support_payload(rule_level)})
+                       {"reason": exc.reason, "safety": _support_payload(screen_level)})
 
-    level = safety.combine(rule_level, result["risk_level"])
+    level = safety.combine(screen_level, result["risk_level"])
     user_msg = Message(conversation_id=conv.id, role="user", source="student", content=text, safety_level=level)
     activity_ids = [catalog[s].id for s in result["slugs"]] if level != "crisis" else []
     reply = Message(conversation_id=conv.id, role="assistant", source="gemini", content=result["reply"],

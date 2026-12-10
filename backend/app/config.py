@@ -71,6 +71,10 @@ class Config:
     GEMINI_FALLBACK_MODEL = os.environ.get("GEMINI_FALLBACK_MODEL", "")
     GEMINI_TIMEOUT_SECONDS = _int("GEMINI_TIMEOUT_SECONDS", 30)
     GEMINI_MAX_RETRIES = _int("GEMINI_MAX_RETRIES", 2)
+    # Optional risk-triage model service (mlops/). Empty = off; the rule screen alone is used.
+    TRIAGE_URL = os.environ.get("TRIAGE_URL", "")
+    TRIAGE_TIMEOUT_SECONDS = float(os.environ.get("TRIAGE_TIMEOUT_SECONDS", "1.5"))
+    TRIAGE_MAX_RETRIES = _int("TRIAGE_MAX_RETRIES", 1)
     GEMINI_THINKING_LEVEL = os.environ.get("GEMINI_THINKING_LEVEL", "low")  # minimal|low|medium|high, empty = model default
     CHAT_CONTEXT_MESSAGES = _int("CHAT_CONTEXT_MESSAGES", 12)  # bounded window sent to Gemini
     MEMORY_SUMMARIES_IN_CONTEXT = _int("MEMORY_SUMMARIES_IN_CONTEXT", 3)

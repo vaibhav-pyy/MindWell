@@ -78,12 +78,15 @@ class GeminiService:
             response_json_schema=schema,
         )
         response = None
+        t0, attempts, used_model = time.perf_counter(), 0, None
         models = [self.model] + ([self.fallback_model] if self.fallback_model and self.fallback_model != self.model else [])
         last_reason = "provider_error"
         for model in models:
             for attempt in range(self.max_retries + 1):
+                attempts += 1
                 try:
                     response = self._get_client().models.generate_content(model=model, contents=contents, config=config)
+                    used_model = model
                     break
                 except errors.ClientError as exc:
                     code = getattr(exc, "code", None)
@@ -110,8 +113,14 @@ class GeminiService:
                     time.sleep(1.5 * (attempt + 1))
             if response is not None:
                 break
+        latency_ms = (time.perf_counter() - t0) * 1000
         if response is None:
+            log.warning("gemini_call outcome=%s attempts=%d latency_ms=%.0f", last_reason, attempts, latency_ms)
             raise AIUnavailable(last_reason, USER_MESSAGES[last_reason])
+        usage = getattr(response, "usage_metadata", None)
+        log.info("gemini_call outcome=ok model=%s model_version=%s attempts=%d latency_ms=%.0f tokens_in=%s tokens_out=%s",
+                 used_model, getattr(response, "model_version", None), attempts, latency_ms,
+                 getattr(usage, "prompt_token_count", None), getattr(usage, "candidates_token_count", None))
 
         candidates = getattr(response, "candidates", None) or []
         finish = str(getattr(candidates[0], "finish_reason", "")) if candidates else ""
