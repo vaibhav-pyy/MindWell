@@ -92,7 +92,7 @@ No step ever contacts anyone automatically.
 | Database | MySQL 8 (InnoDB, PyMySQL); SQLite in-memory for tests |
 | AI | Google Gemini via the official `google-genai` SDK — `gemini-3.8-flash` with `gemini-3.5-flash` fallback (configurable) |
 | Notifications | SMTP e-mail, Twilio SMS (optional, credential-gated) |
-| Testing | pytest (83 tests), scripted end-to-end checks, Playwright headless-browser walkthrough |
+| Testing | pytest (88 backend + 25 ML tests), scripted end-to-end checks, Playwright headless-browser walkthrough |
 
 ## Project structure
 
@@ -106,12 +106,13 @@ MindWell_Prototype/
 │   │   ├── models.py          # 24-table relational schema
 │   │   ├── security.py        # sessions, role decorators, CSRF
 │   │   └── cli.py             # init-db, create-teacher, seed-demo, remove-demo, purge-expired, export-schema
-│   ├── tests/                 # 83 pytest tests (Gemini mocked)
+│   ├── tests/                 # 88 pytest tests (Gemini mocked)
 │   ├── requirements.txt
 │   └── wsgi.py
 ├── frontend/                  # React app (src/pages, src/components, src/lib, src/styles)
 ├── shared/support-config.json # Tele-MANAS / 112 numbers — single source for backend and frontend
 ├── database/schema.sql        # generated MySQL DDL
+├── mlops/                     # optional ML risk-triage model: training, MLflow, FastAPI service, Docker, CI
 ├── docs/                      # API, database, scoring, gamification, security & privacy, status
 ├── assets/                    # screenshots and diagrams used in this README
 ├── prototype/                 # original static HTML mock-ups (reference only)
@@ -225,18 +226,24 @@ Further documentation: [API reference](docs/API.md) · [Database design](docs/DA
 
 ```powershell
 cd backend
-python -m pytest -q            # 83 tests, ~20 s; in-memory SQLite and a scripted fake Gemini — no credentials needed
+python -m pytest -q            # 88 tests, ~30 s; in-memory SQLite and a scripted fake Gemini — no credentials needed
 ```
 
 | Evaluation (technical, not clinical) | Result |
 |---|---|
-| Automated test suite | 83 / 83 passing |
+| Automated backend test suite | 88 / 88 passing |
 | End-to-end checks on MySQL 8.0.46 + live Gemini API | 36 / 36 passing |
 | Headless-browser walkthrough (desktop + 390 px mobile) | 28 page views, no errors or overflow |
 | Rule safety screen, author-constructed set (n = 40) | 16/16 explicit crisis detected; 0/4 indirect; 0 false alarms on hyperbole; 3 false alarms on topic/third-party mentions |
 | Gemini structured output, default vs. capped reasoning | truncated replies 3/8 → 0/6; median latency 5.7 s → 2.5 s |
 
 No user study or clinical validation has been carried out.
+
+### ML risk-triage model (optional)
+
+[`mlops/`](mlops/) adds a scikit-learn second opinion to the rule screen. It can only add caution, never remove it, and is off unless
+`TRIAGE_URL` is set. On held-out **synthetic** messages, crisis recall goes from 0.50 (rules alone) to 1.00 (rules + model), with 10% of
+harmless messages wrongly flagged as crisis. This is not evidence of performance on real students.
 
 ## Limitations and future work
 
