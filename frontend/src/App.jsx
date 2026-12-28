@@ -9,6 +9,7 @@ import NotFound from './pages/NotFound';
 import Dashboard from './pages/student/Dashboard';
 import Chat from './pages/student/Chat';
 import CheckIn from './pages/student/CheckIn';
+import WeeklyCheck from './pages/student/WeeklyCheck';
 import Wellness from './pages/student/Wellness';
 import Activities from './pages/student/Activities';
 import ActivityPlayer from './pages/student/ActivityPlayer';
@@ -46,6 +47,7 @@ export default function App() {
         <Route path="chat" element={<Chat />} />
         <Route path="chat/:conversationId" element={<Chat />} />
         <Route path="checkin" element={<CheckIn />} />
+        <Route path="weekly" element={<WeeklyCheck />} />
         <Route path="wellness" element={<Wellness />} />
         <Route path="activities" element={<Activities />} />
         <Route path="activities/:activityId" element={<ActivityPlayer />} />

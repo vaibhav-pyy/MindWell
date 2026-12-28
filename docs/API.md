@@ -54,6 +54,9 @@ Base path `/api`. JSON in, JSON out.
 | POST | `/checkins` | S | upsert today's (or `date` = yesterday) check-in: `stress, anxiety, mood, sleep_quality, academic_pressure` (1-5, optional), `sleep_hours` (0-16), `stressors[]`, `note`. Returns indicators, XP, new badges |
 | GET | `/checkins?days=30` | S | history (≤365 days) |
 | PATCH/DELETE | `/checkins/<id>` | S | correct / delete |
+| GET | `/weekly-checks` | S | `{this_week, history[]}` (latest 12 weeks); `show_support` is true after a hard week |
+| POST | `/weekly-checks` | S | upsert this week's check: `mood, worry, coping, supported` (1-5, at least one) |
+| DELETE | `/weekly-checks/<id>` | S | delete |
 | GET | `/wellness/summary` | S | latest, 7-day & previous 7-day averages, trends, 30-day series, definitions |
 | GET | `/wellness/methodology` | P | weights, formulas, version |
 

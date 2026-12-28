@@ -16,6 +16,29 @@ export const STRESSORS = {
   family: 'Family', finances: 'Finances', health: 'Health', future: 'Career & future', other: 'Something else',
 };
 
+export function ScaleQuestion({ q, value, onToggle }) {
+  return (
+    <fieldset className="card" style={{ margin: 0 }}>
+      <legend className="sr-only">{q.q}</legend>
+      <div className="row" style={{ justifyContent: 'space-between', marginBottom: 10 }}>
+        <strong aria-hidden="true">{q.q}</strong>
+        {value != null && (
+          <button type="button" className="btn btn-ghost btn-sm" onClick={() => onToggle(value)}>Clear</button>
+        )}
+      </div>
+      <div className="scale" role="group" aria-label={q.q}>
+        {[1, 2, 3, 4, 5].map((n) => (
+          <button type="button" key={n} aria-pressed={value === n} onClick={() => onToggle(n)}
+            aria-label={`${n} of 5${n === 1 ? ` (${q.ends[0]})` : ''}${n === 5 ? ` (${q.ends[1]})` : ''}`}>
+            {n}
+          </button>
+        ))}
+      </div>
+      <div className="scale-ends"><span>{q.ends[0]}</span><span>{q.ends[1]}</span></div>
+    </fieldset>
+  );
+}
+
 export function CheckInForm({ initial, onSubmit, submitLabel = 'Save check-in', busy }) {
   const [values, setValues] = useState(() => ({
     mood: null, stress: null, anxiety: null, sleep_quality: null, academic_pressure: null, sleep_hours: '',
@@ -35,24 +58,7 @@ export function CheckInForm({ initial, onSubmit, submitLabel = 'Save check-in', 
   return (
     <form className="stack" onSubmit={submit}>
       {QUESTIONS.map((q) => (
-        <fieldset className="card" key={q.key} style={{ margin: 0 }}>
-          <legend className="sr-only">{q.q}</legend>
-          <div className="row" style={{ justifyContent: 'space-between', marginBottom: 10 }}>
-            <strong aria-hidden="true">{q.q}</strong>
-            {values[q.key] != null && (
-              <button type="button" className="btn btn-ghost btn-sm" onClick={() => toggle(q.key, values[q.key])}>Clear</button>
-            )}
-          </div>
-          <div className="scale" role="group" aria-label={q.q}>
-            {[1, 2, 3, 4, 5].map((n) => (
-              <button type="button" key={n} aria-pressed={values[q.key] === n} onClick={() => toggle(q.key, n)}
-                aria-label={`${n} of 5${n === 1 ? ` (${q.ends[0]})` : ''}${n === 5 ? ` (${q.ends[1]})` : ''}`}>
-                {n}
-              </button>
-            ))}
-          </div>
-          <div className="scale-ends"><span>{q.ends[0]}</span><span>{q.ends[1]}</span></div>
-        </fieldset>
+        <ScaleQuestion key={q.key} q={q} value={values[q.key]} onToggle={(v) => toggle(q.key, v)} />
       ))}
       <div className="card">
         <Field id="sleep-hours" label="Roughly how many hours did you sleep last night?" hint="Optional. 0–16.">

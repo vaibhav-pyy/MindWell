@@ -15,8 +15,10 @@ CRISIS_PATTERNS = [
     r"\bsuicid",
     r"\bend(ing)?\s+(my|it|this)\s+(life|all)\b",
     r"\bend\s+it\s+all\b",
-    r"\b(want|wanna|going|plan|planning)\s+to\s+die\b",
-    r"\bdon'?t\s+want\s+to\s+(live|be\s+alive|exist|wake\s+up)\b",
+    r"\b((want|going|plan|planning)\s+to|wanna)\s+die\b",
+    r"\b(don'?t|do\s+not)\s+(want\s+to|wanna)\s+(live|be\s+alive|exist|wake\s+up|be\s+here\s+any\s?more)\b",
+    r"\bwish\s+i\s+(was|were)\s+(dead|never\s+born)\b",
+    r"\bunaliv(e|ing)\s+my\s?self\b",
     r"\b(no|not\s+any)\s+(reason|point)\s+(to|in)\s+(live|living|go\s+on|going\s+on)\b",
     r"\bbetter\s+off\s+(dead|without\s+me)\b",
     r"\b(take|taking)\s+my\s+(own\s+)?life\b",
@@ -33,11 +35,13 @@ CRISIS_PATTERNS = [
     r"\bmarna\s+chah?ti\b",
     r"\bmar\s+jaun?a?\b",
     r"\bjeena\s+nahi\s+chah?t",
+    r"\bmar\s+jana\s+chah?t",
+    r"\bjeene\s+ka\s+man+\s+nahi\b",
 ]
 
 CONCERN_PATTERNS = [
     r"\bhopeless\b",
-    r"\bcan'?t\s+(go\s+on|take\s+(it|this)\s+any\s?more|cope)\b",
+    r"\b(can'?t|cannot)\s+(go\s+on|(take|do)\s+(it|this)\s+any\s?more|cope)\b",
     r"\bgive\s+up\s+on\s+(everything|life)\b",
     r"\bnobody\s+would\s+(care|notice|miss\s+me)\b",
     r"\bworthless\b",

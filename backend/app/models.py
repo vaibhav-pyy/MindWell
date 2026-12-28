@@ -206,6 +206,28 @@ class CheckIn(db.Model):
     updated_at = db.Column(db.DateTime, nullable=False, default=utcnow, onupdate=utcnow)
 
 
+class WeeklyCheck(db.Model):
+    """One short look back per week. Private to the student: never sent to teachers or the AI."""
+    __tablename__ = "weekly_checks"
+    __table_args__ = (
+        UniqueConstraint("student_id", "week_start", name="uq_weekly_check_student_week"),
+        CheckConstraint("mood IS NULL OR (mood BETWEEN 1 AND 5)", name="ck_weekly_checks_mood"),
+        CheckConstraint("worry IS NULL OR (worry BETWEEN 1 AND 5)", name="ck_weekly_checks_worry"),
+        CheckConstraint("coping IS NULL OR (coping BETWEEN 1 AND 5)", name="ck_weekly_checks_coping"),
+        CheckConstraint("supported IS NULL OR (supported BETWEEN 1 AND 5)", name="ck_weekly_checks_supported"),
+    )
+
+    id = db.Column(db.Integer, primary_key=True)
+    student_id = db.Column(db.Integer, db.ForeignKey(FK_USER, ondelete="CASCADE"), nullable=False)
+    week_start = db.Column(db.Date, nullable=False)  # Monday, local date (APP_TIMEZONE)
+    mood = db.Column(db.SmallInteger)
+    worry = db.Column(db.SmallInteger)
+    coping = db.Column(db.SmallInteger)
+    supported = db.Column(db.SmallInteger)
+    created_at = db.Column(db.DateTime, nullable=False, default=utcnow)
+    updated_at = db.Column(db.DateTime, nullable=False, default=utcnow, onupdate=utcnow)
+
+
 # ---------------------------------------------------------------------------
 # Activities, recommendations, sessions and completions
 # ---------------------------------------------------------------------------

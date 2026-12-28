@@ -10,6 +10,7 @@
 | Conversation memory (notes + AI summaries, bounded context, deletion) | ✅ Done, verified live | |
 | Safety screen + crisis response | ✅ Done | deterministic + AI escalation; never auto-notifies |
 | Wellness check-ins & indicators (history, trends, correction, methodology) | ✅ Done | non-clinical, documented |
+| Weekly check (once a week, private, offers support after a hard week) | ✅ Done | adds the `weekly_checks` table: re-run `flask init-db` on an existing database |
 | Rule-based daily recommendations + dismiss | ✅ Done | |
 | AI-generated personal activities (validated) | ✅ Done, verified live | |
 | Interactive activities: breathing, guided steps, journaling | ✅ Done | 10 built-in |
@@ -21,11 +22,11 @@
 | Consent-scoped emergency messages (preview → confirm) | ✅ Done | |
 | Email delivery (SMTP) / SMS delivery (Twilio) | ⚠️ Implemented, **not verified with real credentials** | tested with mocked providers; dev outbox verified live |
 | Data export, account deletion, retention purge | ✅ Done | |
-| MySQL | ✅ Verified live on MySQL 8.0.46 | `init-db` creates 24 InnoDB tables, 30 FKs, 18 CHECKs; cascades verified |
+| MySQL | ✅ Verified live on MySQL 8.0.46 | `init-db` creates 24 InnoDB tables, 30 FKs, 18 CHECKs; cascades verified. `weekly_checks` was added later and has only run on SQLite so far |
 
 ## Verification actually performed
 
-1. **Automated backend tests:** `python -m pytest -q` → **88 passed** as of 2026-12-27 (auth, CSRF, roles, cross-user access, idle
+1. **Automated backend tests:** `python -m pytest -q` → **115 passed** as of 2026-12-28 (auth, CSRF, roles, cross-user access, idle
    expiry, cascade deletion, chat persistence, missing key / quota / provider failure / malformed / truncated output,
    crisis handling, memory scoping & no cross-user leakage, scoring formula & validation, recommendations, XP
    idempotency & caps, too-early completion, levels, streaks, badges, AI activity validation, emergency contact

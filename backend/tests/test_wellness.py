@@ -1,4 +1,5 @@
 import re
+from datetime import date
 
 import pytest
 
@@ -79,3 +80,43 @@ def test_methodology_is_public_and_documented(make_client):
     data = r.get_json()["data"]
     assert abs(sum(data["weights"].values()) - 1.0) < 1e-9
     assert re.search("not clinically validated", data["clinical_status"], re.I)
+
+
+def test_weekly_check_saves_once_per_week_and_stays_private(register_student):
+    a = register_student()
+    b = register_student()
+    assert a.post("/api/weekly-checks", {}).status_code == 422
+    assert a.post("/api/weekly-checks", {"mood": 6}).status_code == 422
+    assert a.get("/api/weekly-checks").get_json()["data"] == {"this_week": None, "history": []}
+    assert a.post("/api/weekly-checks", {"mood": 4, "worry": 2}).status_code == 201
+    r = a.post("/api/weekly-checks", {"mood": 3, "coping": 4})  # same week: updates, never duplicates
+    assert r.status_code == 200
+    data = a.get("/api/weekly-checks").get_json()["data"]
+    assert len(data["history"]) == 1 and data["this_week"]["mood"] == 3 and data["this_week"]["worry"] is None
+    assert a.get("/api/account/export").get_json()["data"]["weekly_checks"][0]["mood"] == 3
+    assert b.get("/api/weekly-checks").get_json()["data"]["history"] == []
+    assert b.delete(f"/api/weekly-checks/{data['this_week']['id']}").status_code == 404
+    assert a.delete(f"/api/weekly-checks/{data['this_week']['id']}").status_code == 200
+    assert a.get("/api/weekly-checks").get_json()["data"]["this_week"] is None
+
+
+def test_new_week_starts_a_new_weekly_check(register_student, monkeypatch):
+    s = register_student()
+    for day in (date(2027, 1, 3), date(2027, 1, 4)):  # Sunday, then Monday
+        monkeypatch.setattr("app.routes.wellness.local_today", lambda day=day: day)
+        assert s.post("/api/weekly-checks", {"mood": 4}).status_code == 201
+    data = s.get("/api/weekly-checks").get_json()["data"]
+    assert [w["week_start"] for w in data["history"]] == ["2027-01-04", "2026-12-28"]
+    assert data["this_week"]["week_start"] == "2027-01-04"
+
+
+@pytest.mark.parametrize("answers,expected", [
+    ({"mood": 4, "worry": 2, "coping": 4, "supported": 4}, False),
+    ({"mood": 2, "worry": 3, "coping": 3, "supported": 3}, False),
+    ({"mood": 1}, True),
+    ({"worry": 5}, True),
+    ({"mood": 2, "worry": 4}, True),
+])
+def test_weekly_check_offers_support_after_a_hard_week(register_student, answers, expected):
+    r = register_student().post("/api/weekly-checks", answers)
+    assert r.get_json()["data"]["show_support"] is expected

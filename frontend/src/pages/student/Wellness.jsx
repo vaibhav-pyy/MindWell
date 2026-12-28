@@ -78,6 +78,7 @@ export default function Wellness() {
           <h1>Your wellness indicators</h1>
           <p>Built only from your own check-in answers. A reflection aid — not a clinical score or diagnosis.</p>
         </div>
+        <Link className="btn btn-secondary" to="/app/weekly">Weekly check</Link>
         <Link className="btn btn-primary" to="/app/checkin">{s.checked_in_today ? "Update today's check-in" : 'Check in now'}</Link>
       </div>
 

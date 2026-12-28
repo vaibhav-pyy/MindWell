@@ -18,6 +18,7 @@ export default function Dashboard() {
   const { user } = useAuth();
   const toast = useToast();
   const wellness = useApi('/api/wellness/summary');
+  const weekly = useApi('/api/weekly-checks');
   const progress = useApi('/api/progress');
   const recs = useApi('/api/recommendations/today');
   const emergency = useApi('/api/emergency');
@@ -57,6 +58,16 @@ export default function Dashboard() {
             <p className="small muted" style={{ margin: 0 }}>A 1-minute check-in updates your wellness indicators. Skip any question you like.</p>
           </div>
           <Link className="btn btn-primary btn-sm" to="/app/checkin">Check in</Link>
+        </div>
+      )}
+
+      {weekly.data && !weekly.data.this_week && (
+        <div className="card tinted row" style={{ justifyContent: 'space-between' }}>
+          <div>
+            <h3 style={{ margin: 0 }}>How has your week been?</h3>
+            <p className="small muted" style={{ margin: 0 }}>Four quick questions, once a week. Only you can see your answers.</p>
+          </div>
+          <Link className="btn btn-primary btn-sm" to="/app/weekly">Weekly check</Link>
         </div>
       )}
 

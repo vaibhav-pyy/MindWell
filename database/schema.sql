@@ -232,6 +232,26 @@ CREATE TABLE teacher_profiles (
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
 
+CREATE TABLE weekly_checks (
+	id INTEGER NOT NULL AUTO_INCREMENT, 
+	student_id INTEGER NOT NULL, 
+	week_start DATE NOT NULL, 
+	mood SMALLINT, 
+	worry SMALLINT, 
+	coping SMALLINT, 
+	supported SMALLINT, 
+	created_at DATETIME NOT NULL, 
+	updated_at DATETIME NOT NULL, 
+	PRIMARY KEY (id), 
+	CONSTRAINT uq_weekly_check_student_week UNIQUE (student_id, week_start), 
+	CONSTRAINT ck_weekly_checks_mood CHECK (mood IS NULL OR (mood BETWEEN 1 AND 5)), 
+	CONSTRAINT ck_weekly_checks_worry CHECK (worry IS NULL OR (worry BETWEEN 1 AND 5)), 
+	CONSTRAINT ck_weekly_checks_coping CHECK (coping IS NULL OR (coping BETWEEN 1 AND 5)), 
+	CONSTRAINT ck_weekly_checks_supported CHECK (supported IS NULL OR (supported BETWEEN 1 AND 5)), 
+	FOREIGN KEY(student_id) REFERENCES users (id) ON DELETE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
+
+
 CREATE TABLE xp_transactions (
 	id INTEGER NOT NULL AUTO_INCREMENT, 
 	student_id INTEGER NOT NULL, 
