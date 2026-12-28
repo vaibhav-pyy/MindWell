@@ -19,6 +19,7 @@ users (role: student|teacher)
  ├─1:N─ conversations ──1:N── messages (role, source gemini|safety_template|student, safety_level)
  ├─1:N─ memory_items (student_note | ai_summary) ──N:1── conversations (SET NULL)
  ├─1:N─ checkins (unique per student per day; raw answers + derived indicators + scoring_version)
+ ├─1:N─ weekly_checks (unique per student per week)
  ├─1:N─ activities (owner_student_id NULL = built-in catalog; set = personal AI activity)
  ├─1:N─ activity_recommendations ──N:1── activities   (unique student+activity+day)
  ├─1:N─ activity_sessions ──1:1── activity_completions ──1:0..1── journal_entries
@@ -38,6 +39,7 @@ users (role: student|teacher)
 | XP can't be awarded twice | `UNIQUE(xp_transactions.source_type, source_id)` + check before insert |
 | An activity session completes once | `UNIQUE(activity_completions.session_id)`; concurrent duplicate → `IntegrityError` caught → returns existing |
 | One check-in per day | `UNIQUE(student_id, checkin_date)`; re-submitting updates it |
+| One weekly check per week | `UNIQUE(student_id, week_start)`; re-submitting updates it |
 | Duplicate emergency alerts | `UNIQUE(student_id, client_request_id)` + time-window cooldown |
 | One emergency contact per student | `UNIQUE(emergency_contacts.student_id)` |
 | Valid ranges | `CHECK` constraints on Likert items (1-5), sleep hours (0-16), duration (1-30), enums |

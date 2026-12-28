@@ -4,16 +4,17 @@ from statistics import mean
 from flask import Blueprint, current_app, g, request
 
 from ..extensions import db
-from ..models import CheckIn
+from ..models import CheckIn, WeeklyCheck
 from ..security import student_required
 from ..services import gamification, scoring
-from ..utils import ApiError, iso, json_body, local_today, ok, opt_float, opt_int, req_str
+from ..utils import ApiError, iso, json_body, local_today, ok, opt_float, opt_int, req_str, week_start
 
 bp = Blueprint("wellness", __name__, url_prefix="/api")
 
 ITEM_FIELDS = ("stress", "anxiety", "mood", "sleep_quality", "academic_pressure")
 LEVEL_FIELDS = ("stress_level", "anxiety_level", "mood_level", "sleep_score", "academic_pressure_level",
                 "wellness_index")
+WEEKLY_FIELDS = ("mood", "worry", "coping", "supported")
 
 
 def checkin_dict(c):
@@ -145,6 +146,56 @@ def wellness_summary():
         "disclaimer": "These indicators summarise your own answers. They are a project-specific reflection aid, "
                       "not a clinical assessment or diagnosis.",
     })
+
+
+# --- Weekly check ------------------------------------------------------------------
+
+def weekly_dict(w):
+    # Put every answer on one scale where 1 is hardest. One "1", or two answers of 2 or less, offers support.
+    ease = [6 - w.worry if w.worry else None, w.mood, w.coping, w.supported]
+    ease = [v for v in ease if v is not None]
+    return {"id": w.id, "week_start": w.week_start.isoformat(), **{f: getattr(w, f) for f in WEEKLY_FIELDS},
+            "show_support": min(ease) == 1 or sum(v <= 2 for v in ease) >= 2}
+
+
+@bp.get("/weekly-checks")
+@student_required
+def list_weekly_checks():
+    rows = (WeeklyCheck.query.filter_by(student_id=g.user.id).order_by(WeeklyCheck.week_start.desc()).limit(12).all())
+    history = [weekly_dict(w) for w in rows]
+    this_week = week_start(local_today()).isoformat()
+    return ok({"this_week": next((w for w in history if w["week_start"] == this_week), None), "history": history})
+
+
+@bp.post("/weekly-checks")
+@student_required
+def upsert_weekly_check():
+    """One check per local week (Monday to Sunday). Submitting again in the same week updates it."""
+    data = json_body()
+    answers = {f: opt_int(data, f, 1, 5) for f in WEEKLY_FIELDS}
+    if all(v is None for v in answers.values()):
+        raise ApiError("Please answer at least one question.", 422, "validation_error")
+    week = week_start(local_today())
+    check = WeeklyCheck.query.filter_by(student_id=g.user.id, week_start=week).first()
+    created = check is None
+    if created:
+        check = WeeklyCheck(student_id=g.user.id, week_start=week)
+        db.session.add(check)
+    for field, value in answers.items():
+        setattr(check, field, value)
+    db.session.commit()
+    return ok(weekly_dict(check), 201 if created else 200)
+
+
+@bp.delete("/weekly-checks/<int:check_id>")
+@student_required
+def delete_weekly_check(check_id):
+    check = WeeklyCheck.query.filter_by(id=check_id, student_id=g.user.id).first()
+    if check is None:
+        raise ApiError("Weekly check not found.", 404, "not_found")
+    db.session.delete(check)
+    db.session.commit()
+    return ok({"deleted": True})
 
 
 @bp.get("/wellness/methodology")

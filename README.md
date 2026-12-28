@@ -46,9 +46,10 @@ surveillance of individuals, and "emergency" buttons that claim a message was de
 | Area | What it does |
 |---|---|
 | **AI companion** | Gemini chat with structured JSON output validated on the server; replies labelled by source; honest "no reply was generated" state on failure |
-| **Layered safety** | Deterministic phrase screen (English + romanized Hindi) runs *before* the model; crisis → fixed, human-written message + support panel; model risk flag can only escalate |
+| **Layered safety** | Deterministic phrase screen (English + romanized Hindi) runs *before* the model; crisis → fixed, human-written message + support panel; model risk flag can only escalate; the AI is told to hold its rules under threats, blackmail or role-play |
 | **Conversation memory** | Bounded context (≤12 messages), student-written notes and labelled AI summaries; view, delete or turn off anytime |
 | **Wellness indicators** | Optional daily check-in → documented, non-clinical indicators (mood, stress, worry, sleep, academic pressure, wellness index), trends, corrections |
+| **Weekly check** | Four optional questions once a week (mood, worry, coping, support); private to the student; a hard week shows support options |
 | **Activities** | 10 built-in interactive activities (paced breathing, grounding, journaling, gratitude, study break, walk, sleep reflection, muscle relaxation, planning) + AI-generated personal activities checked against unsafe-content rules |
 | **Rewards** | Server-side XP ledger, levels, streaks and 8 badges; idempotent awards, daily caps, nothing ever taken away |
 | **Teacher analytics** | Opt-in, per-student-averaged weekly class aggregates, suppressed below 5 contributors; rule-based observations + separately labelled AI insight |
@@ -92,7 +93,7 @@ No step ever contacts anyone automatically.
 | Database | MySQL 8 (InnoDB, PyMySQL); SQLite in-memory for tests |
 | AI | Google Gemini via the official `google-genai` SDK — `gemini-3.8-flash` with `gemini-3.5-flash` fallback (configurable) |
 | Notifications | SMTP e-mail, Twilio SMS (optional, credential-gated) |
-| Testing | pytest (88 backend + 25 ML tests), scripted end-to-end checks, Playwright headless-browser walkthrough |
+| Testing | pytest (115 backend + 25 ML tests), scripted end-to-end checks, Playwright headless-browser walkthrough |
 
 ## Project structure
 
@@ -106,7 +107,7 @@ MindWell_Prototype/
 │   │   ├── models.py          # 24-table relational schema
 │   │   ├── security.py        # sessions, role decorators, CSRF
 │   │   └── cli.py             # init-db, create-teacher, seed-demo, remove-demo, purge-expired, export-schema
-│   ├── tests/                 # 88 pytest tests (Gemini mocked)
+│   ├── tests/                 # 115 pytest tests (Gemini mocked)
 │   ├── requirements.txt
 │   └── wsgi.py
 ├── frontend/                  # React app (src/pages, src/components, src/lib, src/styles)
@@ -154,7 +155,7 @@ cd backend
 python -m venv .venv
 .venv\Scripts\activate                       # macOS/Linux: source .venv/bin/activate
 pip install -r requirements-dev.txt
-python -m flask --app wsgi init-db           # creates the database, 24 tables, activities and badges
+python -m flask --app wsgi init-db           # creates the database, 25 tables, activities and badges
 python -m flask --app wsgi create-teacher --email teacher@college.edu --name "Teacher Name"
 python -m flask --app wsgi run --port 5000
 ```
@@ -226,12 +227,12 @@ Further documentation: [API reference](docs/API.md) · [Database design](docs/DA
 
 ```powershell
 cd backend
-python -m pytest -q            # 88 tests, ~30 s; in-memory SQLite and a scripted fake Gemini — no credentials needed
+python -m pytest -q            # 115 tests, ~35 s; in-memory SQLite and a scripted fake Gemini — no credentials needed
 ```
 
 | Evaluation (technical, not clinical) | Result |
 |---|---|
-| Automated backend test suite | 88 / 88 passing |
+| Automated backend test suite | 115 / 115 passing |
 | End-to-end checks on MySQL 8.0.46 + live Gemini API | 36 / 36 passing |
 | Headless-browser walkthrough (desktop + 390 px mobile) | 28 page views, no errors or overflow |
 | Rule safety screen, author-constructed set (n = 40) | 16/16 explicit crisis detected; 0/4 indirect; 0 false alarms on hyperbole; 3 false alarms on topic/third-party mentions |

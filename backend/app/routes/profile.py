@@ -4,7 +4,7 @@ from werkzeug.security import check_password_hash, generate_password_hash
 from ..extensions import db, limiter
 from ..models import (ActivityCompletion, CheckIn, Classroom, ClassMembership, ConsentRecord, Conversation,
                       EmergencyAlert, EmergencyContact, EmergencySharingPreference, JournalEntry, MemoryItem,
-                      XPTransaction)
+                      XPTransaction, WeeklyCheck)
 from ..security import login_required, logout_user, student_required
 from ..utils import ApiError, iso, json_body, ok, req_bool, req_str
 from .auth import AI_CONSENT_VERSION, user_dict, validate_password
@@ -120,6 +120,9 @@ def export_data():
                       "sleep_hours": c.sleep_hours, "sleep_quality": c.sleep_quality,
                       "academic_pressure": c.academic_pressure, "stressors": c.stressors, "note": c.note,
                       "wellness_index": c.wellness_index} for c in CheckIn.query.filter_by(student_id=sid).all()],
+        "weekly_checks": [{"week_start": w.week_start.isoformat(), "mood": w.mood, "worry": w.worry,
+                           "coping": w.coping, "supported": w.supported}
+                          for w in WeeklyCheck.query.filter_by(student_id=sid).all()],
         "journal": [{"prompt": j.prompt, "content": j.content, "at": iso(j.created_at)}
                     for j in JournalEntry.query.filter_by(student_id=sid).all()],
         "activity_completions": [{"activity_id": a.activity_id, "date": a.completion_date.isoformat(),

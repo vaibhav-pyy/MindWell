@@ -39,7 +39,7 @@ chat text, check-in values, contacts or emergency messages.
 
 | Feature | Sent | Never sent |
 |---|---|---|
-| Chat | system instructions; activity catalog; last ≤ 12 messages of the current conversation; if memory is on: the student's own notes and ≤ 3 AI summaries; if opted in: latest check-in indicator numbers | name, email, emergency contact, journal, check-in notes, other students' data |
+| Chat | system instructions; activity catalog; last ≤ 12 messages of the current conversation; if memory is on: the student's own notes and ≤ 3 AI summaries; if opted in: latest check-in indicator numbers | name, email, emergency contact, journal, check-in notes, weekly checks, other students' data |
 | Memory summary | messages of one conversation (not crisis conversations) | identifiers (and any contact details are stripped from the result) |
 | AI activity | the student's short description, time available, preferred type | identifiers |
 | Teacher insight | suppressed weekly class aggregates only | any per-student value or identifier |
@@ -57,6 +57,8 @@ under its Gemini API terms — MindWell cannot promise absolute confidentiality 
 * Summaries and teacher insights: rejected if they contain diagnostic, labelling or surveillance language
   ("disorder", "has depression", "identify students", "statistically significant", …).
 * On any AI failure the UI states that no reply was generated — nothing is fabricated or presented as Gemini output.
+* The chat instructions tell the model to keep its rules under threats, blackmail, role-play or claimed authority, and to
+  treat threats of harm as real. This is an instruction to the model, not a guarantee.
 
 ## Crisis and emergency safeguards
 * A deterministic, auditable phrase screen (English + common romanised Hindi) runs **before** the AI. A crisis hit
