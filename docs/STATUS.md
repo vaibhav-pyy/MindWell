@@ -25,13 +25,13 @@
 
 ## Verification actually performed
 
-1. **Automated backend tests:** `python -m pytest -q` → **83 passed** (auth, CSRF, roles, cross-user access, idle
+1. **Automated backend tests:** `python -m pytest -q` → **88 passed** as of 2026-12-27 (auth, CSRF, roles, cross-user access, idle
    expiry, cascade deletion, chat persistence, missing key / quota / provider failure / malformed / truncated output,
    crisis handling, memory scoping & no cross-user leakage, scoring formula & validation, recommendations, XP
    idempotency & caps, too-early completion, levels, streaks, badges, AI activity validation, emergency contact
    validation & privacy, consent enforcement, message field scoping, truthful delivery statuses, duplicate/cooldown,
    teacher suppression, consent exclusion, aggregate correctness, no identifiers, filter restrictions, AI insight
-   validation, Gemini retry/fallback logic).
+   validation, Gemini retry/fallback logic). The ML tests in `mlops/` add **25 passed** (`pytest`).
 2. **Frontend build:** `npm run build` succeeds (Vite 6).
 3. **Live end-to-end run** (Flask + Waitress + Vite proxy + **real Gemini API**, SQLite file DB, seeded demo data):
    28/28 scripted checks passed — registration, check-in, recommendations, real Gemini chat reply with activity
